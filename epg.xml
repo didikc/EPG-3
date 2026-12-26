@@ -6,75 +6,9 @@
   <channel id="Motorvision+.de">
     <display-name lang="de">Motorvision+</display-name>
     <icon src="http://ngiss.t-online.de/cm1s/media/c106fe8ef548c796be95ef4d6e17d7718e8f765e.png" />
+    <icon src="http://ngiss.t-online.de/cm1s/media/c106fe8ef548c796be95ef4d6e17d7718e8f765e.png" />
     <url>http://www.magentatv.de</url>
   </channel>
-  <programme start="20261226002500 +0000" stop="20261226005500 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Bike</title>
-    <desc lang="de">Zwei Bayern auf einer der härtesten Enduro-Herausforderungen der Welt: Die Ralley Romaniacs. Kompromisslos und unverwüstlich: KTM gegen Aprilia. Zwei Enduros stellen sich dem Extremtest in Rumänien. Faszination Schwarzer Kontinent: Auf Mietmotorrädern von den Karoo-Halbwüsten bis nach Kapstadt. (Senderinfo).</desc>
-    <date>2009</date>
-    <category lang="de">Magazin</category>
-    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
-    <country lang="de">D</country>
-  </programme>
-  <programme start="20261226005500 +0000" stop="20261226012000 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Cars + Life</title>
-    <desc lang="de">Neben Umweltverschmutzung und der Klimakrise bewegt auch das steigende Verkehrsaufkommen Städte dazu, Konzepte für moderne Verkehrsführung zu entwickeln. Wir beleuchten die Situation am Beispiel von Hamburg. Außerdem: der Wintertest des Porsche Taygan. Und: der Volkswagen ID.4 und die neue Mercedes-Benz S-Klasse im Fahrbericht. (Senderinfo).</desc>
-    <date>2021</date>
-    <category lang="de">Magazin</category>
-    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
-    <country lang="de">D</country>
-  </programme>
-  <programme start="20261226012000 +0000" stop="20261226015000 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Classic Ride</title>
-    <desc lang="de">Es war der Griff nach der Oberklasse, besser gesagt nach den Sternen, die auf den Mercedes-Hauben prangten. Opel präsentiert 1964 der Welt die KAD-Baureihe: Kapitän, Admiral und Diplomat. Amerikanisch die Linie, solide deutsch die Technik. Besonders der Diplomat mit der dicken V8-Maschine flößt der Konkurrenz, wie Mercedes und BMW, Furcht ein. Classic Ride präsentiert die gesamte Baureihe inklusive einem ultra seltenen und extra eleganten Diplomat Coupé. (Senderinfo).</desc>
-    <date>2014</date>
-    <category lang="de">Magazin</category>
-    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
-    <country lang="de">D</country>
-  </programme>
-  <programme start="20261226015000 +0000" stop="20261226021500 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Dumbest Stuff on Wheels</title>
-    <sub-title lang="de">; Staffel 2</sub-title>
-    <desc lang="de">Skurrile Pannen, schräge Crashes und unglaublicher Nonsense auf vier Rädern, fabriziert im täglichen Leben und mit der Kamera verewigt. Super Training für die Lachmuskeln! (Senderinfo).</desc>
-    <credits>
-      <actor role="Narrator">Matt Iseman</actor>
-      <producer>Burt Kearns</producer>
-      <producer>Frank Sinton</producer>
-      <producer>Arthur Smith</producer>
-      <producer>Kent Weed</producer>
-    </credits>
-    <date>2011</date>
-    <category lang="de">Dokumentationsreihe</category>
-    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
-    <country lang="de">USA</country>
-    <episode-num system="onscreen">E12</episode-num>
-  </programme>
-  <programme start="20261226021500 +0000" stop="20261226024000 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Tuning – Tiefer geht's nicht!</title>
-    <sub-title lang="de">Kadett C Coupe</sub-title>
-    <desc lang="de">Die Crew von BSG Racing kennt sich mit spektakulären Umbauten bestens aus. Dirk Hattenhauer und seine Jungs haben schon so einige Geschosse veredelt. Jetzt haben sie sich ein ganz besonderes Projekt vorgenommen. Sie wollen ein altes Opel Kadett C Coupe aufmöbeln. Aber nicht einfach so. Das Auto soll das spektakulärste Custom Car werden, das die europäische Tuning-Szene je gesehen hat. Vor der Präsentation stehen nun die finalen Schritte an aber es sind nur noch 6 Tage Zeit. Werden es die Jungs noch rechtzeitig schaffen, das Auto fertigzustellen? (Senderinfo).</desc>
-    <date>2012</date>
-    <category lang="de">Magazin</category>
-    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
-    <country lang="de">D</country>
-    <episode-num system="onscreen">E114</episode-num>
-  </programme>
-  <programme start="20261226024000 +0000" stop="20261226031000 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Mission Mobility</title>
-    <desc lang="de">Dubai am Persischen Golf, Austragungsort eines der härtesten Langstreckenrennen der Welt: den Dunlop Twentyfour Hours. Kaum einer fährt hier auf Sieg, die meisten wollen nur heil ins Ziel kommen. (Senderinfo).</desc>
-    <category lang="de">Magazin</category>
-    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
-  </programme>
-  <programme start="20261226031000 +0000" stop="20261226033500 +0000" channel="Motorvision.TV.de">
-    <title lang="de">Made in....</title>
-    <sub-title lang="de">Unimog</sub-title>
-    <desc lang="de">Er ist Synonym und gleichzeitig Maßstab der allradgetriebenen Fortbewegung. Er ist das Symbol für Qualität im Nutzfahrzeugbau weltweit. Und auch heute – nach 60 Jahren – ist sein Fahrzeugkonzept immer noch einzigartig und 'state of the art'! Zum 60. Geburtstag des Unimog fertigte Mercedes-Benz die erste Unimog Designstudie. Studien ebnen den Weg für neues Fahrzeugdesign und sind daher unablässig. (Senderinfo).</desc>
-    <date>2011</date>
-    <category lang="de">Dokumentationsreihe</category>
-    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
-    <country lang="de">D</country>
-    <episode-num system="onscreen">E23</episode-num>
-  </programme>
   <programme start="20261226033500 +0000" stop="20261226040500 +0000" channel="Motorvision.TV.de">
     <title lang="de">Motorcycles</title>
     <desc lang="de">Diesmal in Motorcycles: Motorradfahren Made in England. Da darf DIE britische Kultmarke schlechthin natürlich nicht fehlen, Triumph. Wir testen die Tiger 800 und die Tiger 1050. Mit ihr bieten die Engländer ein absolutes Funbike, das mit typischem Triple und strammer Abstimmung konkurrenzfähiger ist denn je. Und um dem british way of drive weiter auf den Grund zu gehen, ist Schottland das Ziel einer Motorrad-Tour: In die Highlands mit einer BMW R 1200 RT. (Senderinfo).</desc>
@@ -1015,6 +949,2601 @@
     <category lang="de">Dokumentationsreihe</category>
     <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
     <country lang="de">D</country>
+  </programme>
+  <programme start="20261229040500 +0000" stop="20261229043000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">Salzburger Land Klassik 2026</sub-title>
+    <desc lang="de">Moderator Martin Utberg nimmt an der zweiten Salzburger Land Klassik teil. Sein Teampartner ist Stephan de Haar von der Autostadt Wolfsburg, dem Schaufenster des Volkswagen Konzerns. Die beiden fahren einen besonderen Klassiker aus der Sammlung der Autostadt: einen Golf I GTI Pirelli. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Super Cars</title>
+    <desc lang="de">German Engineering steht seit Jahrzehnten für Qualität, Präzision und vor allem für beeindruckende Autos. Diese Fahrzeuge sind der Beweis: Das teu-erste Auto der Welt trifft den spektakulärsten AMG aller Zeiten. Der 135 Milli-onen Euro teure SLR und der AMG One. Außerdem: Der BMW M240i. Und: Eine Sportlimousine, die auch ökologisch sein will. Der Mercedes-AMG GT 63 S E Performance soll es können. (Senderinfo).</desc>
+    <date>2023</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229054500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Spotted</title>
+    <sub-title lang="de">Italien Special</sub-title>
+    <desc lang="de">Italien Special: Italienische Autos gelten als Inbegriff der eleganten und rassigen Mobilität. Ferrari, Lamborghini, Pagani oder Maserati, MV Spotted zeigt die aufregendsten italienischen Cabrios und Supercars. MV Spotted erklärt den Mythos Ferrari, erzählt die Geschichte der Kultautos Fiat 500, Alfa Spider oder des Ferrari von TV-Detektiv Magnum. Dazu testet Sebastian Vettel den LaFerrari Aperta. (Senderinfo).</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229054500 +0000" stop="20261229061500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">4x4 – Das Allrad Magazin</title>
+    <sub-title lang="de">Allrad-Fun On_ und Offroad</sub-title>
+    <desc lang="de">Allrad macht nur im Gelände Spaß? Keineswegs! Und diese zwei sind der Beweis: Der Subaru Forester startet durch in neuer sechster Generation. Wir checken seine Qualitäten on- und offroad und ergründen sein Erfolgsgeheimnis. Und diese Allrad-Knallbüchse ist wohl eines der außergewöhnlichsten E-Autos. Auf euch warten fünf spannende Fakten und ein Bonus zum Hyundai Ioniq 5 N. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229061500 +0000" stop="20261229064000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Abenteuer Allrad</title>
+    <desc lang="de">Mit dem X6 ActiveHybrid bringt BMW nach Mercedes als zweiter deutscher Premiumhersteller ein Hybridmodell auf den Markt. Und anders als bei der Konkurrenz setzt man bei BMW nicht auf die Limousine, sondern auf das Lifestyle-Modell X6. Das hat als erster BMW den Hybrid an Bord und ist damit eines der leistungsfähigsten Hybridfahrzeuge der Welt. (Senderinfo).</desc>
+    <date>2010</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229064000 +0000" stop="20261229074000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Children's of Alabama Indy GP, Barber Motorsports Park, Alabama</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Programm nach Ansage</category>
+    <icon src="http://img.tvspielfilm.de/10/41/4a/6177d8f58189652ccb4a4110.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261229074000 +0000" stop="20261229080500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Bike</title>
+    <desc lang="de">Die ganze Faszination der Motorräder: Vom Supersportler, Naked Bike oder Tourer bis hin zum Cruiser, Supermoto, Freestyle Motocross oder Rennmaschine. Wir fahren, testen und filmen alles, was zwei Räder hat. Schmierig wird's heute bei Bike, denn das Motorradmagazin zeigt, wie man bei Zweirädern am besten die Kette ölt. Schließlich ist die regelmäßige Wartung ein absolutes Muss. (Senderinfo).</desc>
+    <date>2009</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229080500 +0000" stop="20261229083500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Cars + Life</title>
+    <desc lang="de">Um den neuen Look des Porsche Panamera zu erkennen, muss man genauer hinschauen. Außerdem: Polestar avanciert zum Tesla Gegner und die Toyota Winterfahrschule. (Senderinfo).</desc>
+    <date>2021</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229083500 +0000" stop="20261229090500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Classic Ride</title>
+    <desc lang="de">Sie gehören zu den ältesten motorisierten Fortbewegungsmitteln: Mit Motorrad-Triebwerken bestückte Dreiräder, eine wilde Mischung aus Zweirad und Automobil. Vor über 100 Jahren begründete der Bau von Threewheelern die Sportwagen-Dynastie von Englands ältester noch bestehender Auto-Manufaktur Morgan. Wer denkt, Dreiradfahren sei eine kipplige Angelegenheit, der irrt. Morgan-Threewheeler waren stets im Motorsport erfolgreich. Classic Ride wagt sich auf unbekanntes Terrain und geht mit einem Morgan Threewheeler von 1936 auf Tour. (Senderinfo).</desc>
+    <date>2013</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229090500 +0000" stop="20261229093000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">; Staffel 2</sub-title>
+    <desc lang="de">Skurrile Pannen, schräge Crashes und unglaublicher Nonsense auf vier Rädern, fabriziert im täglichen Leben und mit der Kamera verewigt. Super Training für die Lachmuskeln! (Senderinfo).</desc>
+    <credits>
+      <actor role="Narrator">Matt Iseman</actor>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">USA</country>
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261229093000 +0000" stop="20261229095500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Tuning – Tiefer geht's nicht!</title>
+    <sub-title lang="de">Mechatronik</sub-title>
+    <desc lang="de">Die Firma Mechatronik ist Spezialist für Mercedes Oldtimer. Seit 1997 widmet sich das Team der Restauration und Veredelung der Klassiker. Außerdem: Der Nissan 370 Z ist gehörige Konkurrenz für Posche Cayman &amp; Co, zu einem unschlagbaren Preis. Und: Der Chevrolet Camaro ist ein echtes amerikanisches Muscle-Car. Jetzt gibt es den aktuellen Camaro endlich auch in Europa. Zudem: Das ist zweifellos der mächtigste Gegner von BMW X5M oder X6M. Der Mercedes ML 63 AMG. (Senderinfo).</desc>
+    <date>2012</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E107</episode-num>
+  </programme>
+  <programme start="20261229095500 +0000" stop="20261229102500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Mission Mobility</title>
+    <desc lang="de">Ein Container auf einem Kiesplatz, umgeben von einer bunten Mischung gebrauchter Autos, manche noch gut in Schuss, andere etwas aufpoliert – hier hat der Vorbesitzer bereits seinen Fingerabdruck hinterlassen. Was verbirgt sich hinter diesen leicht verschroben wirkenden Autohändlern? In Motorvision TV erzählen Menschen in Autoberufen ihre Geschichten. (Senderinfo).</desc>
+    <date>2011</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229102500 +0000" stop="20261229105500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">BMW Entwicklung</sub-title>
+    <desc lang="de">Die Entstehungsgeschichte eines Autos ist ein streng gehütetes Geheimnis. Erstmals war es möglich, den Entwicklern fünf Jahre lang über die Schultern zu schauen. Von der Idee bis zum fertigen Auto. 2003 – Die Automobilindustrie ist gesund und stark wie nie. Das System von Angebot und Nachfrage funktioniert. Was aber ist mit einem neuen Modell, das in diesen guten Zeiten beschlossen wurde und jetzt in der Krise auf den Markt kommen wird? (Senderinfo).</desc>
+    <date>2011</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E11</episode-num>
+  </programme>
+  <programme start="20261229105500 +0000" stop="20261229112500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorcycles</title>
+    <desc lang="de">Seit 2014 hat sich der nostalgische Retro-Roadster BMW R nineT zum absoluten Bestseller entwickelt und alle Erwartungen an ein puristisches Klassik-Bike weit übertroffen. Jetzt schlägt die britische Traditionsmarke Triumph zurück mit dem Café Racer ab Werk Thruxton R. Das nach einer englischen Rennstrecke benannte Modell steht bei Triumph seit Jahrzehnten für einen klassischen Café Racer ohne Schnickschnack und sportlich ambitioniert eben für den schnellen Ritt über Landstraßen oder durch die Stadt zum Lieblings-Pub. MOTORVISION TV klärt die Frage, ob die Triumph Thruxton R der BMW R nineT gefährlich werden kann. (Senderinfo).</desc>
+    <date>2016</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229112500 +0000" stop="20261229115500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Zu Besuch bei Porsche Outlaw Magnus Walker in LA</sub-title>
+    <desc lang="de">In Los Angeles besucht Marco, Stilikone und Porsche Outlaw Magnus Walker zum Autotausch und läßt sich zu einem spontanen Stadtrennen verführen. In Walkers Atelier und Ausstellungsräumen, die gerne als Location für Genrefilme genutzt werden, erlebt er einen verblüffenden Blick in das Universum des kultigen Trendsetters, der mit seinen Veredelungen und Umbauten aus einem Porsche 911 kunstvolle Unikate für Rennstrecke und Museum gestaltet. (Senderinfo).</desc>
+    <date>2014</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229115500 +0000" stop="20261229122000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">70 Jahre Porsche Diesel Club</sub-title>
+    <desc lang="de">Top Speed-Moderator Martin Utberg feiert mit den Mitgliedern des Porsche-Diesel Club Europa gleich zwei Jubiläen: 70 Jahre Porsche-Diesel und 30 Jahre Porsche-Diesel Club Europa. Vom Hans-Peter Porsche Traumwerk starten 70 liebevoll gepflegte Porsche-Traktoren zu einer Tour durch Bayern. Schnell geht es nicht, aber der Genuss kommt dabei keineswegs zu kurz. Dazu blickt Martin auf über 45 Jahre seiner Leidenschaft für Porsche zurück. In dieser Zeit saß er am Steuer Hunderter Porsche – an einigen der außergewöhnlichsten Orte der Welt. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261229122000 +0000" stop="20261229125000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Super Cars</title>
+    <desc lang="de">PS-Hungrige Eltern aufgepasst. Wir zeigen Familien-Kombis, die für ordentlichen Adrenalinschub sorgen. Der Audi RS6 Avant mit 1001 PS. Die Spezialisten der Firma MTM katapultieren den Familienkombi in die Hypercar-Liga. Und: Mercedes bietet die C-Klasse auch als AMG-Version an. Der 408 PS starke Kombi soll mehr sein als nur ein Familientransporter. Wir machen den Test! (Senderinfo).</desc>
+    <date>2023</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229125000 +0000" stop="20261229132000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Perfect Ride</title>
+    <desc lang="de">Die Zeiten von Familien-Vans sind vorbei! Heute sind es SUVs, die Platz für 7 Personen plus Gepäck bieten müssen. Bei VW löst der Tayron den Touran ab. Platz ohne Ende und Features aus der Oberklasse machen ihn zur ersten Wahl für Familien. Und Volvo spendiert dem XC90 ein zweites Facelift nach 10 Jahren Produktionszeit. Ist der "Alte Schwede" damit noch up to date? (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229132000 +0000" stop="20261229135000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Italienische Coupes</sub-title>
+    <desc lang="de">Sie gelten als der Inbegriff eines Sportwagens, sie sind atemberaubend und unwiderstehlich, die Coupes von Ferrari, Lamborghini, Maserati und Alfa Romeo. Entworfen von den berühmtesten Designern der Welt ist jeder italienischer Sportwagen aufregend schön wie ein Kunstwerk. Ob 8- oder 12-Zylinder, jeder Motor ist mehr als nur eine Maschine, jeder Motor ist ein Meisterwerk. Ob Ferrari 488, Ferrari FF, Lamborghini Huracan und Aventador oder Maserati Gran Coupe, DreamCars präsentiert die faszinierendsten italienischen Coupes. (Senderinfo).</desc>
+    <date>2016</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E11</episode-num>
+  </programme>
+  <programme start="20261229135000 +0000" stop="20261229141500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Ford</sub-title>
+    <desc lang="de">Brav und bieder, amerikanisch und avantgardistisch – in den 60ger und 70ger Jahren baut Ford einen Klassiker nach dem anderen und immer nach der Formel Ford: Simple Technik, sympathische Form, bezahlbarer Preis. Taunus, Badewanne, Escort und Capri, heute sind sie alle Kult. Car History zeigt die Ford-Klassiker. (Senderinfo).</desc>
+    <date>2013</date>
+    <category lang="de">Dokuserie</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E18</episode-num>
+  </programme>
+  <programme start="20261229141500 +0000" stop="20261229155000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">NTT Indycar Series 2026 Qualifying</title>
+    <sub-title lang="de">Children's of Alabama Indy GP, Barber Motorsports Park, Alabama</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Programm nach Ansage</category>
+    <icon src="http://img.tvspielfilm.de/10/41/4a/6177d8f58189652ccb4a4110.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261229155000 +0000" stop="20261229162000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Supermoto: FIM Supermoto World and European Championship</title>
+    <sub-title lang="de">Supermoto of Nations</sub-title>
+    <date>2026</date>
+    <category lang="de">Motorradsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">F</country>
+  </programme>
+  <programme start="20261229162000 +0000" stop="20261229171000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">FIM Sidecarcross World Championship</title>
+    <sub-title lang="de">GP of Lommel, Belgium</sub-title>
+    <date>2024</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+  </programme>
+  <programme start="20261229171000 +0000" stop="20261229174000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorradsport: FIM Enduro World Championship</title>
+    <sub-title lang="de">Grand Prix of Wales, Rhayader</sub-title>
+    <desc lang="de">In der Sendung werden besten Enduro-Piloten der Welt bei ihren Wettkämpfen rund um den Erdball begleitet. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorradsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">P</country>
+  </programme>
+  <programme start="20261229174000 +0000" stop="20261229190000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">FIM X-Trial World Championship</title>
+    <sub-title lang="de">Grand Prix of Chalone S/Saone, France</sub-title>
+    <desc lang="de">Die Fédération Internationale de Motocyclisme (FIM) organisiert seit 1993 jährlich die X-Trial World Championship. Dabei handelt es sich um einen Geschicklichkeitswettkampf für Motorräder, bei dem Hindernisse mit der Maschine überwunden werden müssen. Die X-Trail-Wettkämpfe finden, im Gegensatz zur Outdoor-Disziplin, in der Halle statt. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorradsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">F</country>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229195500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorsport: IndyCar Series</title>
+    <sub-title lang="de">Acura Grand Prix of Long Beach, Streets of Long Beach, California</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Indycar</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261229195500 +0000" stop="20261229203000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Ride Thailand 2025, Motorradabenteuer Nordthailand</sub-title>
+    <desc lang="de">Der Norden Thailands ein beliebtes Reiseziel, nicht nur für abenteuerlustige individual Touristen. Bekannt ist der Norden für seine bergigen dichtbewaldeten Gebiete und somit ist diese Region auch ein Paradies für Motorradfahrer. Tausende von Kurven auf gut ausgebauten Straßen mit wenig Verkehr und einer Vielfalt an Kultur und Landschaft machen diese Region für uns nun schon zum 4. Mal zu einem perfekten Urlaubsziel um den Winter in Deutschland zu entfliehen. Wir nehmen Euch mit auf einer 1600 Km langen Motorradtour zu den schönsten Orten Nordthailands. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229205500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Alicante 2025 Kurvenrausch in den Bergen der Costa Blanca,</sub-title>
+    <desc lang="de">Alicante – eine Region an der Costa Blanca in Spanien, die jedes Motorradfahrerherz höherschlagen lässt. Das bergige Hinterland mit Pässen von bis zu 1000 Höhenmetern, mit kurvigen Straßen und perfekten Asphalt, wenig Verkehr und einer traumhaften und abwechslungsreichen Umgebung, ist ein Paradies für Motorradfahrer. Ende Juni machte sich M-Motorradreise auf den Weg in die Provinz Alicante. Von Nucia Hills, in der Nähe von Benidorm, starteten wir unsere Tagestouren und haben die Landschaft und Umgebung erfahren und waren zum Schluss von dieser Region total begeistert. (Senderinfo).</desc>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229205500 +0000" stop="20261229212500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung nimmt das Publikum mit in die faszinierende Welt des internationalen Rennsports. Das Format verbindet packende Motorsport‑Action mit fundierten Analysen und liefert einen umfassenden Überblick über bedeutende Rennserien rund um den Globus. Neben spektakulären Szenen auf der Strecke bietet das Format spannende Hintergrundberichte, technische Einblicke und Geschichten über Fahrer, Teams und ihre Herausforderungen. So entsteht ein vielseitiger Blick auf Geschwindigkeit, Wettbewerb und die Leidenschaft, die den Motorsport weltweit antreibt. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229212500 +0000" stop="20261229215500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Gearing Up 2026</title>
+    <desc lang="de">Die pure Leidenschaft für den Rennsport, außergewöhnliche Talente und Nervenkitzel bis zur letzten Sekunde – das verspricht dieses Magazin, das von den spannendsten Motorsportevents berichtet. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261229215500 +0000" stop="20261229222500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Perfect Ride</title>
+    <desc lang="de">Diese kompakten SUVs bringen Stil in den Alltag! Der neue T-Roc ist mit coupehafter neuer Optik dem Erfolg seines Vorgängers auf der Spur. Wir testen ihn in Portugal und werfen einen exklusiven Blick in die Produkti-on. Und der Alfa Romeo Junior versprüht italienischen Charme in jeder Kurve. Wir verraten 5 interessante Facts. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229222500 +0000" stop="20261229225000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Super Cars</title>
+    <desc lang="de">Welcher Sportwagenfan träumt nicht insgeheim von einem Porsche 911. Es ist DER Sportwagen aus Deutschland. Kompakt, ikonisch und wertstabil. Und das, obwohl er mit über 1,3 Millionen Einheiten einer der meistgebauten Sportwagen aller Zeiten ist. Oldtimer-Händler Michael Schnabl, Gründer von Motorlegenden, macht Autoträume wahr. Sein Spezialgebiet: seltene und sündhaft teure Porsche-Modelle. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229225000 +0000" stop="20261229232000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">4x4 – Das Allrad Magazin</title>
+    <sub-title lang="de">VW-Allradler auf Schnee und Eis</sub-title>
+    <desc lang="de">Wir machen den ultimativen Wintertest am Polarkreis! Drei neuste Volkswagen-Allradler Golf R, Tiguan und ID.4 GTX treten in Schweden auf Schnee und Eis gegeneinander an. Welcher VW liefert den größten Fahrspaß, die beste Kontrolle und die wildesten Drifts? Von klassischer Verbrenner bis hin zu elektrischer Präzision wir zeigen, wie jedes Modell die eisigen Kurven meistert. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261229232000 +0000" stop="20261230001500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorsport: IndyCar Series</title>
+    <sub-title lang="de">Acura Grand Prix of Long Beach, Streets of Long Beach, California</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Indycar</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261226002500 +0000" stop="20261226005500 +0000" channel="Motorvision+.de">
+    <title lang="de">Bike</title>
+    <sub-title lang="de">Die Ralley Romaniacs</sub-title>
+    <desc lang="de">Zwei Bayern sind auf einer der härtesten Enduro-Herausforderungen der Welt. Zwei Enduros stellen sich einem Extremtest in Rumänien. Faszination Schwarzer Kontinent: auf Mietmotorrädern von den Karoo-Halbwüsten bis nach Kapstadt.</desc>
+    <date>2016</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E23</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226005500 +0000" stop="20261226012000 +0000" channel="Motorvision+.de">
+    <title lang="de">Cars + Life</title>
+    <sub-title lang="de">Folge 17</sub-title>
+    <desc lang="de">Neben der Klimakrise bewegt auch das steigende Verkehrsaufkommen Städte dazu, Konzepte für moderne Verkehrsführung zu entwickeln. Die Sendung beleuchtet die Situation in Hamburg. Außerdem blickt sie auf den Wintertest des Porsche Taycan.</desc>
+    <date>2021</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Ratgeber</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E17</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226012000 +0000" stop="20261226015000 +0000" channel="Motorvision+.de">
+    <title lang="de">Classic Ride</title>
+    <sub-title lang="de">50 Jahre Opel KAD</sub-title>
+    <desc lang="de">Im Jahr 1964 steigt Opel in den Oberklassemarkt ein und greift damit Mercedes-Benz an.</desc>
+    <date>2015</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226015000 +0000" stop="20261226021500 +0000" channel="Motorvision+.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">Folge 12</sub-title>
+    <desc lang="de">Ein Autofahrer fährt rückwärts in ein Polizeiauto und eine Frau landet in einem Erdloch.</desc>
+    <credits>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Reality</category>
+    <category lang="de">Auto</category>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226021500 +0000" stop="20261226024000 +0000" channel="Motorvision+.de">
+    <title lang="de">Tuning - Tiefer geht`s nicht!</title>
+    <sub-title lang="de">Kadett C Coupé</sub-title>
+    <desc lang="de">Die Crew von BSG Racing will einen Opel Kadett C Coupé aufmöbeln. Das Auto soll das spektakulärste Custom Car der europäischen Tuningszene werden. Vor der Präsentation stehen nun die finalen Schritte an, aber es sind nur noch sechs Tage Zeit.</desc>
+    <date>2017</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226024000 +0000" stop="20261226031000 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 33</sub-title>
+    <desc lang="de">Dubai, am Persischen Golf, ist Austragungsort eines der härtesten Langstreckenrennen der Welt.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E33</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226031000 +0000" stop="20261226033500 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">Unimog</sub-title>
+    <desc lang="de">Er ist Synonym und gleichzeitig Maßstab der allradgetriebenen Fortbewegung, das Symbol für Qualität im Nutzfahrzeugbau weltweit. Und auch heute, nach 60 Jahren, ist sein Fahrzeugkonzept immer noch einzigartig. Zum 60. Geburtstag des Unimogs fertigt Mercedes-Benz die erste Unimog-Designstudie. Studien ebnen den Weg für neues Fahrzeugdesign und sind daher unablässig.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226033500 +0000" stop="20261226040500 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">Triumph Tiger 800 XC</sub-title>
+    <desc lang="de">Diesmal geht es um Motorradfahren "Made in England". Da darf DIE britische Kultmarke schlechthin natürlich nicht fehlen, Triumph. Wir testen die Tiger 800 und die Tiger 1050. Mit ihr bieten die Engländer ein absolutes Funbike.</desc>
+    <date>2014</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226040500 +0000" stop="20261226043000 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Gelebte Oldtimerträume - Florida II</sub-title>
+    <desc lang="de">Für viele sind die Corvette oder der Ford Mustang das Sinnbild amerikanischer Autobaukunst in den 60ern. Auf der Suche nach diesen amerikanischen Traumautos macht Tillmann Moritz in Florida eine überraschende Entdeckung.</desc>
+    <date>2015</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Deutsche SUV</sub-title>
+    <desc lang="de">BMW X5M, Audi Q7, Mercedes GLS und Porsche Cayenne turbo - es sind die stärksten und schnellsten SUVs der Welt. SportsUtilityVehicles Made in Germany gelten als Inbegriff für technische Perfektion, überlegene Fahrleistungen und einzigartigen Komfort.</desc>
+    <date>2018</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226052500 +0000" channel="Motorvision+.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Ride Thailand 2025, Motorradabenteuer Nordthailand Teil 3</sub-title>
+    <desc lang="de">Der Norden Thailands ist nicht nur bei abenteuerlustigen Touristen ein sehr beliebtes Reiseziel. Die bergigen und dicht bewaldeten Gebiete machen ihn auch zu einem Paradies für Motorradfahrer. Erfahren Sie mehr über diese faszinierende Region!</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226052500 +0000" stop="20261226055500 +0000" channel="Motorvision+.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Ride Thailand 2025, Motorradabenteuer Nordthailand Teil 4</sub-title>
+    <desc lang="de">Der Norden Thailands ist nicht nur bei abenteuerlustigen Touristen ein sehr beliebtes Reiseziel. Die bergigen und dicht bewaldeten Gebiete machen die Region auch zu einem Paradies für Motorradfahrer. Erfahren Sie mehr über diese faszinierende Region!</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226055500 +0000" stop="20261226062500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E25</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226062500 +0000" stop="20261226065500 +0000" channel="Motorvision+.de">
+    <title lang="de">Gearing Up 2026</title>
+    <sub-title lang="de">Folge 10</sub-title>
+    <desc lang="de">Diese Sendung verspricht Leidenschaft für den Rennsport, außergewöhnliche Talente und Nervenkitzel.</desc>
+    <date>2022</date>
+    <category lang="de">Auto</category>
+    <country lang="de">GR</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226065500 +0000" stop="20261226072500 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <sub-title lang="de">Quadratisch Praktisch Gut</sub-title>
+    <desc lang="de">Quadratisch, praktisch, gut! Wenn Design und Image zweitrangig sind und der reine Zweck im Vordergrund steht, bietet VW jetzt 3 Antworten auf eine Frage: Multivan, ID.Buzz und Transporter sind die drei Alltagshelden für alle Fälle.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E110</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226072500 +0000" stop="20261226075500 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Faszination Mercedes S-Klasse</sub-title>
+    <desc lang="de">Sie gilt als die erfolgreichste Luxus-Limousine weltweit und setzt Maßstäbe in Sachen Technologie und Sicherheit: die Mercedes S-Klasse. Doch warum ist das so? Was macht dieses Fahrzeug so besonders und unterscheidet es von allen anderen?</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E233</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226075500 +0000" stop="20261226082500 +0000" channel="Motorvision+.de">
+    <title lang="de">4x4 - Das Allrad Magazin</title>
+    <sub-title lang="de">Allrad-Alleskönner</sub-title>
+    <desc lang="de">Diese Allradler meistern alles ¿ vom Sand, über Wasser bis hin zu schwerem Gelände. Selbst bei einer wochenlangen Expeditionsreise durch entlegenste Orte geben sie nicht auf.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E89</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226082500 +0000" stop="20261226085500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Supermoto World and European Championship 2026</title>
+    <sub-title lang="de">GP Belgium, Mettet</sub-title>
+    <desc lang="de">Motorradrennfahrer kämpfen bei der Weltmeisterschaft und Europameisterschaft um den Sieg.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226085500 +0000" stop="20261226095000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Sidecarcross World Championship 2024</title>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226095000 +0000" stop="20261226102000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Enduro World Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">PT</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226102000 +0000" stop="20261226114500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM X-Trial World Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226114500 +0000" stop="20261226121500 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Jetsprint Championship 2026</title>
+    <desc lang="de">Extreme Jetsprint-Action in Neuseeland. Enge Kurse, volle Power und spektakuläre Fahrten ¿ die NZ Jetsprint Championship mit maximalem Adrenalin.</desc>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226121500 +0000" stop="20261226124500 +0000" channel="Motorvision+.de">
+    <title lang="de">UIM F1H2O World Powerboat Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226124500 +0000" stop="20261226131500 +0000" channel="Motorvision+.de">
+    <title lang="de">UIM Aquabike World Championship 2026</title>
+    <sub-title lang="de">2026 Runabout Freestyle Shanghai</sub-title>
+    <desc lang="de">Gezeigt werden spektakuläre und unterhaltsame Events, die auf dem Wasser stattfinden.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226131500 +0000" stop="20261226140500 +0000" channel="Motorvision+.de">
+    <title lang="de">Australian Boat Racing 2026</title>
+    <desc lang="de">Extreme Powerboote auf offenem Wasser. Hohe Geschwindigkeiten, Wellen und Nervenkitzel. Die Offshore Superboat Championship ist Australiens wichtigste Boot-Serie.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226140500 +0000" stop="20261226145500 +0000" channel="Motorvision+.de">
+    <title lang="de">UIM E1 World Championship 2025</title>
+    <desc lang="de">Elektrische Powerboote im direkten Duell. Nachhaltig, spektakulär und zukunftsweisend ¿ die E1 Series bringt Hochgeschwindigkeitsrennen aufs Wasser.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226145500 +0000" stop="20261226152500 +0000" channel="Motorvision+.de">
+    <title lang="de">P1 Offshore Championship 2024</title>
+    <desc lang="de">Die P1 Offshore Championship ist eine in den USA ansässige Bootsrennserie. Diese ist dafür bekannt erstklssige Bootrennen zu bieten, wo die Fahrer Geschwindigkeiten von bis zu 250 km/h erreichen.</desc>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226152500 +0000" stop="20261226155000 +0000" channel="Motorvision+.de">
+    <title lang="de">Icelandic Formula Offroad 2026</title>
+    <sub-title lang="de">2026 - Stangarhylur, Part 2</sub-title>
+    <desc lang="de">Die Sendung berichtet von der „Formula Off Road", die in Island ihren Ursprung hat.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">IS</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226155000 +0000" stop="20261226162000 +0000" channel="Motorvision+.de">
+    <title lang="de">Monster Jam Championship 2025</title>
+    <sub-title lang="de">2025 Seattle, Washinton</sub-title>
+    <desc lang="de">Riesige, vier Meter lange Monstertrucks kämpfen gegeneinander in Rennen und Freestyle-Wettbewerben rund um die Welt.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226162000 +0000" stop="20261226165000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Quadcross World Championship 2026</title>
+    <desc lang="de">Gezeigt werden internationale Motocross-Rennen mit Quads auf Offroad-Rennstrecken.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226165000 +0000" stop="20261226173500 +0000" channel="Motorvision+.de">
+    <title lang="de">Australian Drag Racing Championship 2024</title>
+    <sub-title lang="de">2024 Top Fuel Final, Willowbank</sub-title>
+    <desc lang="de">Die Australian Drag Racing Championship ist eine regionale Motorsportserie für Top-Benzin-Dragster, die in unter 5 Sekunden Geschwindigkeiten von rund 500 km/h erreichen.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Natur und Tiere</category>
+    <country lang="de">AU</country>
+    <episode-num system="onscreen">E7</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226173500 +0000" stop="20261226180500 +0000" channel="Motorvision+.de">
+    <title lang="de">All Wheel Drive Safari Challenge 2025</title>
+    <sub-title lang="de">Round 8, Walters Arena</sub-title>
+    <desc lang="de">Verschiedene Allradautos fahren in der All Wheel Safari Championship um den Titel des Champions.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226180500 +0000" stop="20261226183500 +0000" channel="Motorvision+.de">
+    <title lang="de">EMX Quad European Championship 2024</title>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226183500 +0000" stop="20261226190000 +0000" channel="Motorvision+.de">
+    <title lang="de">US Pro Pulling 2023</title>
+    <sub-title lang="de">US Pro Pulling 2023 - Evansville, Indiana, 2 Wheel Drive Trucks</sub-title>
+    <desc lang="de">Höhepunkte und Zusammenfassungen aus der Welt des Motorsports werden präsentiert.</desc>
+    <date>2024</date>
+    <category lang="de">Sport</category>
+    <country lang="de">GB</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">E385</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226195500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Java House Grand Prix of Arlington, Streets of Arlington, Texas</sub-title>
+    <desc lang="de">Übertragung von Rennen der IndyCar Serie.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226195500 +0000" stop="20261226202500 +0000" channel="Motorvision+.de">
+    <title lang="de">Belgian Rally Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">BE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226202500 +0000" stop="20261226205000 +0000" channel="Motorvision+.de">
+    <title lang="de">Scottish Rally Championship 2026</title>
+    <sub-title lang="de">Gravel</sub-title>
+    <desc lang="de">Die Scottish Rally Championship führt in mehreren anspruchsvollen Rallys durch Schottland.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226205000 +0000" stop="20261226215000 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Rally Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226215000 +0000" stop="20261226221500 +0000" channel="Motorvision+.de">
+    <title lang="de">Tour European Rally 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226221500 +0000" stop="20261226224500 +0000" channel="Motorvision+.de">
+    <title lang="de">Tour European Rally 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226224500 +0000" stop="20261226233000 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Rally Championship 2025</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227003000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Java House Grand Prix of Arlington, Streets of Arlington, Texas</sub-title>
+    <desc lang="de">Übertragung von Rennen der IndyCar Serie.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227005500 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 14</sub-title>
+    <desc lang="de">Rennlegende Hans Joachim Stuck nimmt beim 24-Stunden-Rennen Abschied vom aktiven Rennsport. Er hatte mit nur 19 Jahren hier das erste 24-Stunden-Rennen gewonnen und sich deshalb den Nürburgring für seine Abschiedsvorstellung ausgesucht.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227005500 +0000" stop="20261227012000 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">PG Bikes</sub-title>
+    <desc lang="de">Die Firma PG Bikes ist momentan das innovativste Fahrradunternehmen in Deutschland und liegt genau im bayrischen Regensburg. Der Chef Manuel Ostner und sein Team Regensburger entwickeln und stellen Elektro-Fahrräder im Retro-Look her.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E6</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227012000 +0000" stop="20261227015000 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">Frischluftfahrspaß auf zwei und drei Rädern</sub-title>
+    <desc lang="de">Gezeigt werden die neuesten Modelle und die berühmtesten Motorradklassiker.</desc>
+    <date>2024</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E31</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227015000 +0000" stop="20261227022000 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Gelebte Oldtimerträume - Cote d'Azur</sub-title>
+    <desc lang="de">Der deutsche Unternehmer Tillmann Miritz ist Oldtimer-Fan durch und durch. Sein Traum ist es, mit seinem Mercedes Cabriolet 280 SE 3.5 durch die USA zu fahren. Dazu muss aber sein Prachtstück per Schiff über den Atlantik gebracht werden.</desc>
+    <date>2017</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E15</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227022000 +0000" stop="20261227024500 +0000" channel="Motorvision+.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">Top Speed Stories mit Jörg Ramme</sub-title>
+    <desc lang="de">Es geht um schnelle Autos und die berühmtesten Renn- und Rallyestrecken. Der Moderator Martin Utberg nimmt aktiv an den schönsten Oldtimerveranstaltungen der Welt teil. Man erlebt die ganze Geschichte der klassischen Juwelen.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NL</country>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S6 E265</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227024500 +0000" stop="20261227031000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Performance Hybride</sub-title>
+    <desc lang="de">Die Sendung stellt verschiedenen Hybridfahrzeuge der Extraklasse mit hoher Motorleistung vor.</desc>
+    <date>2022</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E218</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227031000 +0000" stop="20261227033500 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <sub-title lang="de">Audi Q3 Weltpremiere</sub-title>
+    <desc lang="de">Audis wirtschaftliche Lage ist angespannt. Kosten müssen runter und Gewinne müssen hoch. Als eines der meistverkauften Modelle hat der Erfolg des neuen Q3 großen Einfluss auf die Zukunft der bayrischen Marke. Wir sind bei der Weltpremiere dabei, haben Platz genommen im neue Kompakt-SUV und mit Experten gesprochen.</desc>
+    <date>2025</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E104</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227033500 +0000" stop="20261227040500 +0000" channel="Motorvision+.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Deutsche Coupes</sub-title>
+    <desc lang="de">Die Sendung präsentiert die renommiertesten Automarken der Welt sowie die legendärsten Autos aller Zeiten aus Vergangenheit und Gegenwart. In jeder Folge werden die faszinierendsten Modelle eines Autotyps aus einem Land gezeigt.</desc>
+    <date>2019</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227040500 +0000" stop="20261227043000 +0000" channel="Motorvision+.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Lancia</sub-title>
+    <desc lang="de">Hier erfolgt ein Profil der legendären Erfolge, technologische Innovationen und exklusive Fahrzeuge, die Lancia weltberühmt machten.</desc>
+    <date>2014</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Supermoto World and European Championship 2026</title>
+    <sub-title lang="de">GP Belgium, Mettet</sub-title>
+    <desc lang="de">Motorradrennfahrer kämpfen bei der Weltmeisterschaft und Europameisterschaft um den Sieg.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227075000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Ontario Honda Dealers Indy Toronto: Rennen</sub-title>
+    <desc lang="de">From Streets of Toronto in Toronto.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227075000 +0000" stop="20261227084000 +0000" channel="Motorvision+.de">
+    <title lang="de">IndyNXT 2026</title>
+    <desc lang="de">Die Nachwuchsserie der IndyCar: Junge Talente kämpfen auf Ovalen und Rundkursen um den Aufstieg. Schnell, hart und der direkte Weg in die NTT IndyCar Series.</desc>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227084000 +0000" stop="20261227093500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Good Ranchers 250: Qualifying in Phoenix (Arizona)</sub-title>
+    <desc lang="de">Übertragung von Rennen der IndyCar Serie.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227093500 +0000" stop="20261227103500 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Speedway Championship 2026</title>
+    <sub-title lang="de">World 240s</sub-title>
+    <desc lang="de">Präsentiert wird eine Motorsport-Meisterschaft für Speedway-Rennen in Neuseeland.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NZ</country>
+    <episode-num system="onscreen">E7</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227103500 +0000" stop="20261227112500 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Speedway Championship 2026</title>
+    <sub-title lang="de">NZ Stockcars</sub-title>
+    <desc lang="de">Präsentiert wird eine Motorsport-Meisterschaft für Speedway-Rennen in Neuseeland.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NZ</country>
+    <episode-num system="onscreen">E8</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227112500 +0000" stop="20261227123500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026 Qualifying</title>
+    <sub-title lang="de">XPEL GP at Road America, Road America, Wisconsin</sub-title>
+    <desc lang="de">From Road America in Elkhart Lake, Wis.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227123500 +0000" stop="20261227133000 +0000" channel="Motorvision+.de">
+    <title lang="de">British GT Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227133000 +0000" stop="20261227141500 +0000" channel="Motorvision+.de">
+    <title lang="de">British GT Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227141500 +0000" stop="20261227144000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIA European Truck Racing Series 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227144000 +0000" stop="20261227150500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIA European Truck Racing Series 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227150500 +0000" stop="20261227153500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIA European Truck Racing Series 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227153500 +0000" stop="20261227160000 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E23</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227162500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E24</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227162500 +0000" stop="20261227165500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E25</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227165500 +0000" stop="20261227172000 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E26</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227172000 +0000" stop="20261227175000 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Wir präsentieren Neuigkeiten vom fünften Lauf des deutschen Porsche Carrera Cup sowie Highlights vom vierten Lauf der Formula Regional European Championship. Zudem gibt es Neuigkeiten vom letzten Lauf der SRO GT World Challenge Asia.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E27</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227175000 +0000" stop="20261227181500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Wir präsentieren Ihnen die Highlights der fünften Runde der Ferrari Challenge Europe in Portimão (Portugal), doch zunächst begeben wir uns auf den Circuit Paul Ricard in Frankreich für einen Bericht über die zweite Runde der E4 Championship.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E28</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227181500 +0000" stop="20261227184500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E29</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227184500 +0000" stop="20261227194500 +0000" channel="Motorvision+.de">
+    <title lang="de">IndyNXT 2026</title>
+    <desc lang="de">Die Nachwuchsserie der IndyCar: Junge Talente kämpfen auf Ovalen und Rundkursen um den Aufstieg. Schnell, hart und der direkte Weg in die NTT IndyCar Series.</desc>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261227194500 +0000" stop="20261228015500 +0000" channel="Motorvision+.de">
+    <title lang="de">IMSA WeatherTech SportsCar Championship 2026</title>
+    <sub-title lang="de">Sahlen's Six Hours of The Glen, Watkins Glen International Raceway</sub-title>
+    <desc lang="de">Die Sendereihe überträgt die Rennen der IMSA WeatherTech SportsCar Championship.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228015500 +0000" stop="20261228025500 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Speedway Championship 2026</title>
+    <sub-title lang="de">World 240s</sub-title>
+    <desc lang="de">Präsentiert wird eine Motorsport-Meisterschaft für Speedway-Rennen in Neuseeland.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NZ</country>
+    <episode-num system="onscreen">E7</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228025500 +0000" stop="20261228035000 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Speedway Championship 2026</title>
+    <sub-title lang="de">NZ Stockcars</sub-title>
+    <desc lang="de">Präsentiert wird eine Motorsport-Meisterschaft für Speedway-Rennen in Neuseeland.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NZ</country>
+    <episode-num system="onscreen">E8</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228035000 +0000" stop="20261228050000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026 Qualifying</title>
+    <sub-title lang="de">XPEL GP at Road America, Road America, Wisconsin</sub-title>
+    <desc lang="de">From Road America in Elkhart Lake, Wis.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228055000 +0000" channel="Motorvision+.de">
+    <title lang="de">Spotted</title>
+    <sub-title lang="de">Audi vs BMW</sub-title>
+    <desc lang="de">In der Sendung werden der BMW M4 und der Audi RS 5 in einem Test miteinander verglichen.</desc>
+    <date>2017</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Reisen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E18</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228055000 +0000" stop="20261228061500 +0000" channel="Motorvision+.de">
+    <title lang="de">4x4 - Das Allrad Magazin</title>
+    <sub-title lang="de">Smart Adventures</sub-title>
+    <desc lang="de">Der Can-Am Outlander und Maverick R sind die ultimativen Fun-Geräte für Offroad-Fahrspaß.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Magazin</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E86</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228061500 +0000" stop="20261228064500 +0000" channel="Motorvision+.de">
+    <title lang="de">Abenteuer Allrad</title>
+    <sub-title lang="de">Folge 14</sub-title>
+    <desc lang="de">Im Mittelpunkt dieser Sendung stehen Gelände-Urgesteine und PKW mit Allradantrieb.</desc>
+    <date>2019</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228064500 +0000" stop="20261228074000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Java House Grand Prix of Arlington, Streets of Arlington, Texas</sub-title>
+    <desc lang="de">Übertragung von Rennen der IndyCar Serie.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228074000 +0000" stop="20261228080500 +0000" channel="Motorvision+.de">
+    <title lang="de">Bike</title>
+    <sub-title lang="de">Harley-Davidson XR 1200</sub-title>
+    <desc lang="de">Auf dem Pannoniaring testet ein Profi-Rennfahrer, was in der Ducati 848 steckt. In der Ausgabe des Magazins werden außerdem die Kawasaki ZX 10-R und die Honda Fireblade getestet. Tim Schrick fährt die beiden 1000er auf der Rennstrecke in Jerez.</desc>
+    <date>2018</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228080500 +0000" stop="20261228083500 +0000" channel="Motorvision+.de">
+    <title lang="de">Cars + Life</title>
+    <sub-title lang="de">Folge 10</sub-title>
+    <desc lang="de">Der Hamburger Flughafen experimentiert mit der klimaneutralen Produktion von Kerosin. Außerdem geht es um den Porsche 911 Turbo am Hockenheimring mit Ex-Rallye-Weltmeister Walter Röhrl. Zudem testen alle den Aston Martin DBS Superleggera.</desc>
+    <date>2020</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Ratgeber</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228083500 +0000" stop="20261228090500 +0000" channel="Motorvision+.de">
+    <title lang="de">Classic Ride</title>
+    <sub-title lang="de">Sportwagen-Generationen</sub-title>
+    <desc lang="de">Die Sendung blickt zurück auf über hundert Jahre Automobilgeschichte und präsentiert Rennsport in seiner Ur-Form. Schon der beste Rennfahrer aller Zeiten, Juan Manuel Fangio, ging mit einem Ford A Speedster auf Siegesfahrt.</desc>
+    <date>2014</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">S2 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228090500 +0000" stop="20261228093000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">Folge 12</sub-title>
+    <desc lang="de">Ein Autofahrer fährt rückwärts in ein Polizeiauto und eine Frau landet in einem Erdloch.</desc>
+    <credits>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Reality</category>
+    <category lang="de">Auto</category>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="Motorvision+.de">
+    <title lang="de">Tuning - Tiefer geht`s nicht!</title>
+    <sub-title lang="de">Streetmag</sub-title>
+    <desc lang="de">Auf dem berühmten Autohof bei Geiselwind ist immer was geboten. Einmal im Jahr treffen sich US-Klassiker, Customs und Hot Rods auf der Street Mag Show. Außerdem testet der ehemalige Rennfahrer Bernd Schneider in Sevilla das C-Klasse AMG Coupé.</desc>
+    <date>2014</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E4</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228102500 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 12</sub-title>
+    <desc lang="de">Auch wenn es erst die achte Saison des German Race War ist, reisen Besucher aus mehr als 20 Ländern zu dem Mega-Event an. Der Fangemeinde ist es egal, welche Art von Sportwagen fährt, solange sie ein schnelles Rennen zu sehen bekommt.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228102500 +0000" stop="20261228105500 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">Autonomes Fahren</sub-title>
+    <desc lang="de">Vorgestellt wird das autonome Fahren, das heißt, das Auto bewegt sich selbstständig ohne seinen Halter. Diese Fahrzeuge sind mit Computern ausgestattet und es werden unterschiedliche Situationen im Alltagsverkehr gezeigt.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228105500 +0000" stop="20261228112500 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">BMW R5 Hommage</sub-title>
+    <desc lang="de">Mit der R5 Hommage erinnert BMW an sein legendäres Modell R5 aus dem Jahre 1936. Das Motorrad war damals bahnbrechend unter anderem mit der ersten Telegabel vorne. Eine neue Studie zeigt, wie ein baldiges Serienbike aussehen könnte.</desc>
+    <date>2014</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E23</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228112500 +0000" stop="20261228115500 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Die Porsche Schrauber von San Francisco</sub-title>
+    <desc lang="de">Ein Porscheliebhaber aus Hamburg lässt sich ein original 1984er-Porsche 911 Coupé vom Auto-Profiler Big Mike aus Los Angeles besorgen. Mit dem Traumwagen geht es auf einen abenteuerlichen Roadtrip durch den Westen der Staaten.</desc>
+    <date>2015</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228115500 +0000" stop="20261228122000 +0000" channel="Motorvision+.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">Salzburger Land Klassik 2026</sub-title>
+    <desc lang="de">Moderator Martin Utberg nimmt an der zweiten Salzburger Land Klassik teil. Sein Teampartner ist Stephan de Haar von der Autostadt Wolfsburg, dem Schaufenster des Volkswagen Konzerns.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">NL</country>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S6 E270</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228122000 +0000" stop="20261228125000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">German Engineering</sub-title>
+    <desc lang="de">Beleuchtet werden beeindruckende Fahrzeuge, die für die deutsche Ingenieurskunst stehen. So wird ein besonderer Blick auf das teuerste Auto der Welt geblickt, den SLR sowie auch den AMG One. Auch wird der BMW M240i genauer betrachtet.</desc>
+    <date>2023</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E219</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228125000 +0000" stop="20261228132000 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <sub-title lang="de">Kompakt-Offensive</sub-title>
+    <desc lang="de">Kompaktfahrzeuge bieten praktische, geräumige sowie vielseitige Eigenschaften für den Alltag. Im Blickpunkt stehen das neue Kia Sportage Facelift sowie weitere Modelle der koreanischen Reihe und fünf Fakten zum beliebten Volkswagen Tiguan.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E107</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228132000 +0000" stop="20261228135000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Italienische Cabrios</sub-title>
+    <desc lang="de">Es sind die schönsten, elegantesten und aufregendsten Cabrios der Welt, die offenen Sportwagen von Ferrari, Alfa Romeo, Lamborghini und Maserati. Designt mit umwerfenden Linien und Proportionen, einzigartigen Motoren und unvergleichlichem italienischen Flair sind die offenen Sportwagen wie der Ferrari 488 Spyder, der Lamborghini Aventador Roadster oder der Maserati Gran Cabrio die Autos der "Grande Emozione". Die Sendung präsentiert die exklusivsten italienischen Coupés.</desc>
+    <date>2016</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228135000 +0000" stop="20261228141500 +0000" channel="Motorvision+.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Saab - Aufstieg und Fall einer Kultmarke</sub-title>
+    <desc lang="de">Sie sind schick, schräg und schwedisch - die Autos der Kultmarke Saab. Von Anfang an baut Saab Autos, die anders sind als andere: Die Karosserie ist individuell, die Technik innovativ und die Sicherheit vorbildlich. Doch am Ende ist Saab insolvent. Für die Fans lebt die Marke aber immer weiter. Die Sendung zeigt den Aufstieg und den Fall der einzigartigen Firma aus Schweden, vom allerersten Prototypen bis zum bisher letzten Traumwagen, dem Saab 9-5 II.</desc>
+    <date>2015</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228141500 +0000" stop="20261228155000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026 Qualifying</title>
+    <sub-title lang="de">Java House Grand Prix of Arlington: Qualifying</sub-title>
+    <desc lang="de">Übertragung von Rennen der IndyCar Serie.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228155000 +0000" stop="20261228162000 +0000" channel="Motorvision+.de">
+    <title lang="de">Belgian Rally Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">BE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228162000 +0000" stop="20261228170500 +0000" channel="Motorvision+.de">
+    <title lang="de">Scottish Rally Championship 2026</title>
+    <sub-title lang="de">Gravel</sub-title>
+    <desc lang="de">Die Scottish Rally Championship führt in mehreren anspruchsvollen Rallys durch Schottland.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228170500 +0000" stop="20261228180000 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Rally Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Motorvision+.de">
+    <title lang="de">Tour European Rally 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="Motorvision+.de">
+    <title lang="de">Tour European Rally 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228195500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Children's of Alabama Indy GP: Rennen</sub-title>
+    <desc lang="de">Vom Barber Motorsports Park in Birmingham, Alabama, USA.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228195500 +0000" stop="20261228202500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Supermoto World and European Championship 2026</title>
+    <sub-title lang="de">Supermoto of Nations</sub-title>
+    <desc lang="de">Die Saison 2025 beginnt auf der Rennstrecke von Albaida in Spanien. Sie wird im vierten Jahr in Folge auf der Strecke von Tramatza auf Sardinien (Italien) fortgesetzt, gefolgt vom S1GP von Deutschland in St. Wendel. Von dort aus geht es weiter nach Ungarn – einem Neuzugang im Kalender 2025 – auf die Strecke von Visonta, wo in Kürze die Arbeiten am neuen Offroad-Abschnitt und am neuen Sky-Abschnitt beginnen werden.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228202500 +0000" stop="20261228211500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Sidecarcross World Championship 2024</title>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228211500 +0000" stop="20261228214500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Enduro World Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">PT</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228214500 +0000" stop="20261228230500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM X-Trial World Championship 2026</title>
+    <sub-title lang="de">FIM X-Trial World Championship 2026: Grand Prix of Chalone S/Saone, France</sub-title>
+    <desc lang="de">Die Übertragung von nationalen und internationalen Trial-Wettkämpfen.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228230500 +0000" stop="20261228233500 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Enduro World Championship 2025</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">PT</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261228233500 +0000" stop="20261229003500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Children's of Alabama Indy GP: Rennen</sub-title>
+    <desc lang="de">Vom Barber Motorsports Park in Birmingham, Alabama, USA.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229003500 +0000" stop="20261229010000 +0000" channel="Motorvision+.de">
+    <title lang="de">Cars + Life</title>
+    <sub-title lang="de">Folge 10</sub-title>
+    <desc lang="de">Der Hamburger Flughafen experimentiert mit der klimaneutralen Produktion von Kerosin. Außerdem geht es um den Porsche 911 Turbo am Hockenheimring mit Ex-Rallye-Weltmeister Walter Röhrl. Zudem testen alle den Aston Martin DBS Superleggera.</desc>
+    <date>2020</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Ratgeber</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229012500 +0000" channel="Motorvision+.de">
+    <title lang="de">Classic Ride</title>
+    <sub-title lang="de">Sportwagen-Generationen</sub-title>
+    <desc lang="de">Die Sendung blickt zurück auf über hundert Jahre Automobilgeschichte und präsentiert Rennsport in seiner Ur-Form. Schon der beste Rennfahrer aller Zeiten, Juan Manuel Fangio, ging mit einem Ford A Speedster auf Siegesfahrt.</desc>
+    <date>2014</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">S2 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229012500 +0000" stop="20261229015000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">Folge 12</sub-title>
+    <desc lang="de">Ein Autofahrer fährt rückwärts in ein Polizeiauto und eine Frau landet in einem Erdloch.</desc>
+    <credits>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Reality</category>
+    <category lang="de">Auto</category>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229015000 +0000" stop="20261229021500 +0000" channel="Motorvision+.de">
+    <title lang="de">Tuning - Tiefer geht`s nicht!</title>
+    <sub-title lang="de">Streetmag</sub-title>
+    <desc lang="de">Auf dem berühmten Autohof bei Geiselwind ist immer was geboten. Einmal im Jahr treffen sich US-Klassiker, Customs und Hot Rods auf der Street Mag Show. Außerdem testet der ehemalige Rennfahrer Bernd Schneider in Sevilla das C-Klasse AMG Coupé.</desc>
+    <date>2014</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E4</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229021500 +0000" stop="20261229024000 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 12</sub-title>
+    <desc lang="de">Auch wenn es erst die achte Saison des German Race War ist, reisen Besucher aus mehr als 20 Ländern zu dem Mega-Event an. Der Fangemeinde ist es egal, welche Art von Sportwagen fährt, solange sie ein schnelles Rennen zu sehen bekommt.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229024000 +0000" stop="20261229031000 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">Autonomes Fahren</sub-title>
+    <desc lang="de">Vorgestellt wird das autonome Fahren, das heißt, das Auto bewegt sich selbstständig ohne seinen Halter. Diese Fahrzeuge sind mit Computern ausgestattet und es werden unterschiedliche Situationen im Alltagsverkehr gezeigt.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229031000 +0000" stop="20261229033500 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">BMW R5 Hommage</sub-title>
+    <desc lang="de">Mit der R5 Hommage erinnert BMW an sein legendäres Modell R5 aus dem Jahre 1936. Das Motorrad war damals bahnbrechend unter anderem mit der ersten Telegabel vorne. Eine neue Studie zeigt, wie ein baldiges Serienbike aussehen könnte.</desc>
+    <date>2014</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E23</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229033500 +0000" stop="20261229040500 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Die Porsche Schrauber von San Francisco</sub-title>
+    <desc lang="de">Ein Porscheliebhaber aus Hamburg lässt sich ein original 1984er-Porsche 911 Coupé vom Auto-Profiler Big Mike aus Los Angeles besorgen. Mit dem Traumwagen geht es auf einen abenteuerlichen Roadtrip durch den Westen der Staaten.</desc>
+    <date>2015</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229040500 +0000" stop="20261229043000 +0000" channel="Motorvision+.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">Salzburger Land Klassik 2026</sub-title>
+    <desc lang="de">Moderator Martin Utberg nimmt an der zweiten Salzburger Land Klassik teil. Sein Teampartner ist Stephan de Haar von der Autostadt Wolfsburg, dem Schaufenster des Volkswagen Konzerns.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">NL</country>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S6 E270</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">German Engineering</sub-title>
+    <desc lang="de">Beleuchtet werden beeindruckende Fahrzeuge, die für die deutsche Ingenieurskunst stehen. So wird ein besonderer Blick auf das teuerste Auto der Welt geblickt, den SLR sowie auch den AMG One. Auch wird der BMW M240i genauer betrachtet.</desc>
+    <date>2023</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E219</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229054500 +0000" channel="Motorvision+.de">
+    <title lang="de">Spotted</title>
+    <sub-title lang="de">Italien Special</sub-title>
+    <desc lang="de">Wir erklären den Mythos Ferrari und erzählen die Geschichte der Kultautos Fiat 500.</desc>
+    <date>2017</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Reisen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E19</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229054500 +0000" stop="20261229061500 +0000" channel="Motorvision+.de">
+    <title lang="de">4x4 - Das Allrad Magazin</title>
+    <sub-title lang="de">Allrad-Fun: On- und Offroad</sub-title>
+    <desc lang="de">Allrad macht nur im Gelände Spaß? Keineswegs! Und diese zwei sind der Beweis: Wir checken den neuen Subaru Forester on- und Offroad. Und: Diese Allrad-Knallbüchse ist wohl eines der außergewöhnlichsten E-Autos. Fünf Fakten zum Hyundai Ioniq 5 N.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Magazin</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E87</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229061500 +0000" stop="20261229064000 +0000" channel="Motorvision+.de">
+    <title lang="de">Abenteuer Allrad</title>
+    <sub-title lang="de">Folge 69</sub-title>
+    <desc lang="de">Mit dem X6 ActiveHybrid bringt BMW nach Mercedes als zweiter deutscher Premiumhersteller ein Hybridmodell auf den Markt. Dabei ist das Modell von BMW auf Basis des Lifestyle-Modells X6 eines der leistungsfähigsten Hybridfahrzeuge der Welt.</desc>
+    <date>2020</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E69</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229064000 +0000" stop="20261229074000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Children's of Alabama Indy GP: Rennen</sub-title>
+    <desc lang="de">Vom Barber Motorsports Park in Birmingham, Alabama, USA.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229074000 +0000" stop="20261229080500 +0000" channel="Motorvision+.de">
+    <title lang="de">Bike</title>
+    <sub-title lang="de">Folge 9</sub-title>
+    <desc lang="de">In der aktuellen Ausgabe des Magazins wird es schmierig. Es wird gezeigt, wie man bei den geliebten Zweirädern am besten die Kette ölt. Schließlich ist die regelmäßige Wartung ein absolutes Muss, um auch in Zukunft wahre Fahrfreude zu erleben.</desc>
+    <date>2017</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E9</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229080500 +0000" stop="20261229083500 +0000" channel="Motorvision+.de">
+    <title lang="de">Cars + Life</title>
+    <sub-title lang="de">Folge 15</sub-title>
+    <desc lang="de">Um den neuen Look des Porsche Panamera zu erkennen, muss man genauer hinschauen.</desc>
+    <date>2021</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Ratgeber</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E15</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229083500 +0000" stop="20261229090500 +0000" channel="Motorvision+.de">
+    <title lang="de">Classic Ride</title>
+    <sub-title lang="de">Morgan Threewheeler</sub-title>
+    <desc lang="de">Sie gehören zu den ältesten motorisierten Fortbewegungsmitteln: mit Motorrad-Triebwerken bestückte Dreiräder, eine wilde Mischung aus Zweirad und Automobil. Vor über 100 Jahren begründete der Bau von Threewheelern die Sportwagen-Dynastie von Englands ältester noch bestehender Automanufaktur Morgan. Wer denkt, Dreiradfahren sei eine kippelige Angelegenheit, der irrt. Morgan-Threewheeler waren stets im Motorsport erfolgreich. Diese Folge geht mit einem Morgan-Threewheeler von 1936 auf Tour.</desc>
+    <date>2015</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">S2 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229090500 +0000" stop="20261229093000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">Folge 13</sub-title>
+    <desc lang="de">Mensch und Maschine ergeben manchmal keine gute Mischung. Besonders wenn es um die Bedienung von sehr schweren oder schnellen Fahrzeugen geht. In der Sendung werden Videoaufnahmen gezeigt, die den Beweis antreten wollen.</desc>
+    <credits>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Reality</category>
+    <category lang="de">Auto</category>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E13</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229093000 +0000" stop="20261229095500 +0000" channel="Motorvision+.de">
+    <title lang="de">Tuning - Tiefer geht`s nicht!</title>
+    <sub-title lang="de">Mechatronik</sub-title>
+    <desc lang="de">Die Firma Mechatronik ist Spezialist für Mercedes-Oldtimer. Seit 1997 widmet sich das Team der Restauration und Veredelung der Klassiker. Außerdem wird über den Nissan 370Z berichtet, der Porsche Cayman &amp; Co gehörige Konkurrenz macht.</desc>
+    <date>2014</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E5</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229095500 +0000" stop="20261229102500 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 18</sub-title>
+    <desc lang="de">Menschen in Autoberufen wie Autoverkäufer und Schrotthändler werden in der Sendung begleitet.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E5</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229102500 +0000" stop="20261229105500 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">BMW Entwicklung Teil 1</sub-title>
+    <desc lang="de">Gezeigt wird die Entstehungsgeschichte eines Autos, von der Idee bis zum fertig hergestellten Produkt. Über einen Zeitraum von fünf Jahren hat man erstmals Entwicklern über die Schultern geschaut.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229105500 +0000" stop="20261229112500 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">Café Racer ab Werk: Triumph Thruxton R</sub-title>
+    <desc lang="de">Seit 2014 hat sich der nostalgische Retro-Roadster BMW R nineT zum absoluten Bestseller entwickelt und alle Erwartungen an ein puristisches Klassikbike weit übertroffen. Jetzt schlägt die britische Traditionsmarke Triumph zurück mit dem Café Racer ab Werk Thruxton R. Das nach einer englischen Rennstrecke benannte Modell steht seit Jahrzehnten für einen klassischen Café Racer ohne Schnickschnack. Die Sendung klärt die Frage, ob die Triumph Thruxton R der BMW R nineT gefährlich werden kann.</desc>
+    <date>2017</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229112500 +0000" stop="20261229115500 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Zu Besuch bei Porsche Outlaw Magnus Walker in LA</sub-title>
+    <desc lang="de">In Los Angeles besucht Marco Stilikone und Porsche Outlaw Magnus Walker. In Walkers Atelier und Ausstellungsräumen, die gerne als Location für Genrefilme genutzt werden, erlebt er einen verblüffenden Blick in das Universum des kultigen Trendsetters.</desc>
+    <date>2015</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229115500 +0000" stop="20261229122000 +0000" channel="Motorvision+.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">70 Jahre Porsche Diesel Club</sub-title>
+    <desc lang="de">Top-Speed-Moderator Martin Utberg feiert mit den Mitgliedern des Porsche-Diesel Club Europa gleich zwei Jubiläen: 70 Jahre Porsche-Diesel und 30 Jahre Porsche-Diesel Club Europa.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">NL</country>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S6 E271</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229122000 +0000" stop="20261229125000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Familien auf der Überholspur</sub-title>
+    <desc lang="de">Gezeigt werden Familien-Kombis, die einige PS besitzen und für einen Adrenalinschub sorgen. So wird der Audi RS6 Avant mit 1001 PS präsentiert. Zudem werden auch Fahrzeuge von der Firma MTM, sowie auch die C-Klasse von Mercedes in der AMG Version.</desc>
+    <date>2023</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E220</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229125000 +0000" stop="20261229132000 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <sub-title lang="de">Platz für 7</sub-title>
+    <desc lang="de">Die Zeiten von Familien-Vans sind vorbei! Heute sind es SUVs, die Platz für 7 Personen plus Gepäck bieten müssen. Bei VW löst der Tayron den Touran ab. Platz ohne Ende und Features aus der Oberklasse machen ihn zur ersten Wahl für Familien. Und Volvo spendiert dem XC90 ein zweites Facelift nach 10 Jahren Produktionszeit. Ist der Alte Schwede damit noch up to date?</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E108</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229132000 +0000" stop="20261229135000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Italienische Coupes</sub-title>
+    <desc lang="de">Sie gelten als der Inbegriff eines Sportwagens, sie sind atemberaubend und unwiderstehlich, die Coupes von Ferrari, Lamborghini, Maserati und Alfa Romeo. Ob Acht- oder Zwölfzylindermotor, jeder ist mehr als nur eine Maschine, es sind Meisterwerke.</desc>
+    <date>2019</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229135000 +0000" stop="20261229141500 +0000" channel="Motorvision+.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Ford</sub-title>
+    <desc lang="de">Ford stellt in den 60er und 70er Jahren einen Klassiker nach dem anderen her. Die Formel dazu lautet: einfache Technik, sympathische Form, bezahlbarer Preis. Zu den Kultautos zählen unter anderem Taunus, Escort und Capri.</desc>
+    <date>2017</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E18</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229141500 +0000" stop="20261229155000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026 Qualifying</title>
+    <sub-title lang="de">Children's Of Alabama Indy Grand Prix: Qualifying</sub-title>
+    <desc lang="de">Vom Barber Motorsports Park in Birmingham, Alabama, USA.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229155000 +0000" stop="20261229162000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Supermoto World and European Championship 2026</title>
+    <sub-title lang="de">Supermoto of Nations</sub-title>
+    <desc lang="de">Die Saison 2025 beginnt auf der Rennstrecke von Albaida in Spanien. Sie wird im vierten Jahr in Folge auf der Strecke von Tramatza auf Sardinien (Italien) fortgesetzt, gefolgt vom S1GP von Deutschland in St. Wendel. Von dort aus geht es weiter nach Ungarn – einem Neuzugang im Kalender 2025 – auf die Strecke von Visonta, wo in Kürze die Arbeiten am neuen Offroad-Abschnitt und am neuen Sky-Abschnitt beginnen werden.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229162000 +0000" stop="20261229171000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Sidecarcross World Championship 2024</title>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229171000 +0000" stop="20261229174000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM Enduro World Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">PT</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229174000 +0000" stop="20261229190000 +0000" channel="Motorvision+.de">
+    <title lang="de">FIM X-Trial World Championship 2026</title>
+    <sub-title lang="de">FIM X-Trial World Championship 2026: Grand Prix of Chalone S/Saone, France</sub-title>
+    <desc lang="de">Die Übertragung von nationalen und internationalen Trial-Wettkämpfen.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229195500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Acura Grand Prix of Long Beach: Rennen</sub-title>
+    <desc lang="de">Vom Streets of Long Beach Circuit in Long Beach, Kalifornien, USA.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229195500 +0000" stop="20261229203000 +0000" channel="Motorvision+.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Ride Thailand 2025, Motorradabenteuer Nordthailand Teil 5</sub-title>
+    <desc lang="de">Der Norden Thailands ist ein beliebtes Reiseziel, nicht nur für abenteuerlustige individuelle Touristen. Bekannt ist der Norden für seine bergigen, dicht bewaldeten Gebiete und somit ist diese Region auch ein Paradies für Motorradfahrer. Tausende von Kurven auf gut ausgebauten Straßen mit wenig Verkehr und einer Vielfalt an Kultur und Landschaft machen diese Region für uns nun schon zum 4. Mal zu einem perfekten Urlaubsziel, um den Winter in Deutschland zu entfliehen.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229205500 +0000" channel="Motorvision+.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Alicante 2025 Kurvenrausch in den Bergen der Costa Blanca, Teil 1</sub-title>
+    <desc lang="de">Alicante - eine Region an der Costa Blanca in Spanien, die jedes Motorradfahrerherz höherschlagen lässt.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229205500 +0000" stop="20261229212500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E26</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229212500 +0000" stop="20261229215500 +0000" channel="Motorvision+.de">
+    <title lang="de">Gearing Up 2026</title>
+    <sub-title lang="de">Folge 11</sub-title>
+    <desc lang="de">Die Sendung gibt Einblicke in das Geschehen der weltweit einzigartigsten Motorsport-Events.</desc>
+    <date>2022</date>
+    <category lang="de">Auto</category>
+    <country lang="de">GR</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229215500 +0000" stop="20261229222500 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <desc lang="de">Gezeigt werden die Neuheiten in der Welt der Mobilität, inklusive Autos und berühmte Fahrer.</desc>
+    <date>2012</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229222500 +0000" stop="20261229225000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Porsche Motorlegenden</sub-title>
+    <desc lang="de">Der Porsche 911 ist eine deutsche Sportwagen-Ikone: kompakt, wertstabil und begehrt. Trotz hoher Produktionszahlen bleibt er ein Traum. Der Oldtimer-Händler Michael Schnabl hat sich auf seltene, exklusive Porsche-Modelle spezialisiert.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E234</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229225000 +0000" stop="20261229232000 +0000" channel="Motorvision+.de">
+    <title lang="de">4x4 - Das Allrad Magazin</title>
+    <sub-title lang="de">VW-Allradler auf Schnee und Eis</sub-title>
+    <desc lang="de">Wir machen den ultimativen Wintertest am Polarkreis. Die drei neuesten Volkswagen-Allradler "Golf R", "Tiguan" und "ID.4 GTX" treten in Schweden auf Schnee und Eis gegeneinander an. Welcher VW liefert den größten Fahrspaß und die wildesten Drifts?</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E88</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261229232000 +0000" stop="20261230001500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Acura Grand Prix of Long Beach: Rennen</sub-title>
+    <desc lang="de">Vom Streets of Long Beach Circuit in Long Beach, Kalifornien, USA.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230001500 +0000" stop="20261230004500 +0000" channel="Motorvision+.de">
+    <title lang="de">Cars + Life</title>
+    <sub-title lang="de">Folge 15</sub-title>
+    <desc lang="de">Um den neuen Look des Porsche Panamera zu erkennen, muss man genauer hinschauen.</desc>
+    <date>2021</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Ratgeber</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E15</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230004500 +0000" stop="20261230011500 +0000" channel="Motorvision+.de">
+    <title lang="de">Classic Ride</title>
+    <sub-title lang="de">Morgan Threewheeler</sub-title>
+    <desc lang="de">Sie gehören zu den ältesten motorisierten Fortbewegungsmitteln: mit Motorrad-Triebwerken bestückte Dreiräder, eine wilde Mischung aus Zweirad und Automobil. Vor über 100 Jahren begründete der Bau von Threewheelern die Sportwagen-Dynastie von Englands ältester noch bestehender Automanufaktur Morgan. Wer denkt, Dreiradfahren sei eine kippelige Angelegenheit, der irrt. Morgan-Threewheeler waren stets im Motorsport erfolgreich. Diese Folge geht mit einem Morgan-Threewheeler von 1936 auf Tour.</desc>
+    <date>2015</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">S2 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230011500 +0000" stop="20261230014000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">Folge 13</sub-title>
+    <desc lang="de">Mensch und Maschine ergeben manchmal keine gute Mischung. Besonders wenn es um die Bedienung von sehr schweren oder schnellen Fahrzeugen geht. In der Sendung werden Videoaufnahmen gezeigt, die den Beweis antreten wollen.</desc>
+    <credits>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Reality</category>
+    <category lang="de">Auto</category>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E13</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230014000 +0000" stop="20261230021000 +0000" channel="Motorvision+.de">
+    <title lang="de">Tuning - Tiefer geht`s nicht!</title>
+    <sub-title lang="de">Mechatronik</sub-title>
+    <desc lang="de">Die Firma Mechatronik ist Spezialist für Mercedes-Oldtimer. Seit 1997 widmet sich das Team der Restauration und Veredelung der Klassiker. Außerdem wird über den Nissan 370Z berichtet, der Porsche Cayman &amp; Co gehörige Konkurrenz macht.</desc>
+    <date>2014</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E5</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230021000 +0000" stop="20261230023500 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 18</sub-title>
+    <desc lang="de">Menschen in Autoberufen wie Autoverkäufer und Schrotthändler werden in der Sendung begleitet.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E5</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230023500 +0000" stop="20261230030500 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">BMW Entwicklung Teil 1</sub-title>
+    <desc lang="de">Gezeigt wird die Entstehungsgeschichte eines Autos, von der Idee bis zum fertig hergestellten Produkt. Über einen Zeitraum von fünf Jahren hat man erstmals Entwicklern über die Schultern geschaut.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230030500 +0000" stop="20261230033500 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">Café Racer ab Werk: Triumph Thruxton R</sub-title>
+    <desc lang="de">Seit 2014 hat sich der nostalgische Retro-Roadster BMW R nineT zum absoluten Bestseller entwickelt und alle Erwartungen an ein puristisches Klassikbike weit übertroffen. Jetzt schlägt die britische Traditionsmarke Triumph zurück mit dem Café Racer ab Werk Thruxton R. Das nach einer englischen Rennstrecke benannte Modell steht seit Jahrzehnten für einen klassischen Café Racer ohne Schnickschnack. Die Sendung klärt die Frage, ob die Triumph Thruxton R der BMW R nineT gefährlich werden kann.</desc>
+    <date>2017</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230033500 +0000" stop="20261230040500 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Zu Besuch bei Porsche Outlaw Magnus Walker in LA</sub-title>
+    <desc lang="de">In Los Angeles besucht Marco Stilikone und Porsche Outlaw Magnus Walker. In Walkers Atelier und Ausstellungsräumen, die gerne als Location für Genrefilme genutzt werden, erlebt er einen verblüffenden Blick in das Universum des kultigen Trendsetters.</desc>
+    <date>2015</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230040500 +0000" stop="20261230043000 +0000" channel="Motorvision+.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">70 Jahre Porsche Diesel Club</sub-title>
+    <desc lang="de">Top-Speed-Moderator Martin Utberg feiert mit den Mitgliedern des Porsche-Diesel Club Europa gleich zwei Jubiläen: 70 Jahre Porsche-Diesel und 30 Jahre Porsche-Diesel Club Europa.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">NL</country>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S6 E271</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Familien auf der Überholspur</sub-title>
+    <desc lang="de">Gezeigt werden Familien-Kombis, die einige PS besitzen und für einen Adrenalinschub sorgen. So wird der Audi RS6 Avant mit 1001 PS präsentiert. Zudem werden auch Fahrzeuge von der Firma MTM, sowie auch die C-Klasse von Mercedes in der AMG Version.</desc>
+    <date>2023</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E220</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230055000 +0000" channel="Motorvision+.de">
+    <title lang="de">Spotted</title>
+    <sub-title lang="de">Episode 14</sub-title>
+    <desc lang="de">Dragsterrennen ist ein Motorsport mit Suchtpotenzial. In den "Top-Fuel Methanol Dragstern" arbeiten V8-Motoren mit über 5000 PS. Spannung ist garantiert, wenn die Piloten in weniger als fünf Sekunden auf 500 Kilometer pro Stunde beschleunigen.</desc>
+    <date>2017</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Reisen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E20</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230055000 +0000" stop="20261230062000 +0000" channel="Motorvision+.de">
+    <title lang="de">4x4 - Das Allrad Magazin</title>
+    <sub-title lang="de">VW-Allradler auf Schnee und Eis</sub-title>
+    <desc lang="de">Wir machen den ultimativen Wintertest am Polarkreis. Die drei neuesten Volkswagen-Allradler "Golf R", "Tiguan" und "ID.4 GTX" treten in Schweden auf Schnee und Eis gegeneinander an. Welcher VW liefert den größten Fahrspaß und die wildesten Drifts?</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E88</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230062000 +0000" stop="20261230064500 +0000" channel="Motorvision+.de">
+    <title lang="de">Abenteuer Allrad</title>
+    <sub-title lang="de">Folge 52</sub-title>
+    <desc lang="de">Dieses Magazin beschäftigt sich mit verschiedenen Offroad-tauglichen und allradgetriebenen Fahrzeugen. Es informiert über Gelände-Urgesteine und PKW mit Allradantrieb. Die Fahrzeuge werden präsentiert und deren Qualitäten genauer untersucht.</desc>
+    <date>2020</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S4 E52</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230064500 +0000" stop="20261230074000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Acura Grand Prix of Long Beach: Rennen</sub-title>
+    <desc lang="de">Vom Streets of Long Beach Circuit in Long Beach, Kalifornien, USA.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230074000 +0000" stop="20261230080500 +0000" channel="Motorvision+.de">
+    <title lang="de">Bike</title>
+    <sub-title lang="de">Auf dem Motorad um die Welt</sub-title>
+    <desc lang="de">BMW gilt als der erfolgreichste Motorradhersteller Deutschlands. Fast jedes zweite Bike auf deutschen Straßen kommt aus Bayern. Und einmal im Jahr treffen sich die BMW-Fans in Garmisch-Partenkirchen zu den traditionellen BMW-Days.</desc>
+    <date>2017</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230080500 +0000" stop="20261230083500 +0000" channel="Motorvision+.de">
+    <title lang="de">Cars + Life</title>
+    <sub-title lang="de">Folge 20</sub-title>
+    <desc lang="de">Klaus Niedzwiedz macht sich mit dem Porsche Taycan auf den Weg zum Hockenheimring.</desc>
+    <date>2021</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Ratgeber</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">E20</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230083500 +0000" stop="20261230090500 +0000" channel="Motorvision+.de">
+    <title lang="de">Classic Ride</title>
+    <sub-title lang="de">50 Jahre Porsche 911</sub-title>
+    <desc lang="de">Er ist der Inbegriff des deutschen Sportwagens und ein Mythos auf Rädern. Der Porsche 911 hat begeisterte Anhänger auf der ganzen Welt und die feiern sein 50. Jubiläum. Die Sendung zeigt die wichtigsten Modelle des Elfers.</desc>
+    <date>2015</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">S2 E13</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230090500 +0000" stop="20261230093000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">Folge 12</sub-title>
+    <desc lang="de">Ein Autofahrer fährt rückwärts in ein Polizeiauto und eine Frau landet in einem Erdloch.</desc>
+    <credits>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Reality</category>
+    <category lang="de">Auto</category>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="Motorvision+.de">
+    <title lang="de">Tuning - Tiefer geht`s nicht!</title>
+    <sub-title lang="de">Brabus</sub-title>
+    <desc lang="de">Der MF5 GT ist ein Kraftpaket aus dem Hause Wiesmann. Außerdem wird die Firma Brabus aus Bottrop vorgestellt. Wer selbst die Leistung eines Mercedes-AMG als zu gering empfindet, ist bei einer der bekanntesten Tuner-Firmen der Welt genau richtig.</desc>
+    <date>2014</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S5 E6</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230102500 +0000" channel="Motorvision+.de">
+    <title lang="de">Mission Mobility</title>
+    <sub-title lang="de">Folge 25</sub-title>
+    <desc lang="de">Tonga ist eine konstitutionelle Monarchie. Peter Goldstern war bereits im Dienste des Vaters von George Tupou dem 5. Inzwischen zählt er zu den engsten Vertrauten des Königs und darf als Einziger die königliche Maschine fliegen.</desc>
+    <date>2018</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Reality</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S2 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230102500 +0000" stop="20261230105500 +0000" channel="Motorvision+.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">BMW Entwicklung Teil 2</sub-title>
+    <desc lang="de">Von den acht entwickelten Fahrzeugen aus dem Designwettbewerb wird der Sieger gekürt. Alle Modelle sind vergleichbar und werden 500 Testkunden sowie einer Jury präsentiert. Die Jury wählt zwei Modelle für das Finale aus.</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230105500 +0000" stop="20261230113000 +0000" channel="Motorvision+.de">
+    <title lang="de">Motorcycles</title>
+    <sub-title lang="de">Naked Bike aus Bella Italia</sub-title>
+    <desc lang="de">Ducati produziert seit Jahrzehnten unter dem Namen "Monster" ein modernes Naked Bike, das neben einer tollen Optik mit feiner Fahrwerkstechnik glänzt. Das absolute Spitzenmodell ist die Ducati Monster 1200 R, die nicht nur Fans der Marke begeistert.</desc>
+    <date>2017</date>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230115500 +0000" channel="Motorvision+.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Schrauber-Geschichten aus der Kalifornischen Wüste</sub-title>
+    <desc lang="de">Marco besucht die Stars der kalifornischen Car-Customizing-Szene im Apple Valley. Big Mike nimmt ihn außerdem mit auf einen Motorrad-Ausritt mit seinen Biker-Freunden über die Staubseen der High Desert.</desc>
+    <date>2015</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230115500 +0000" stop="20261230122500 +0000" channel="Motorvision+.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">Eggentaler Herbst Classic 2026</sub-title>
+    <desc lang="de">Moderator Martin Utberg nimmt mit seinem Teampartner Adrian Derr an der Eggentaler Herbst Classic teil. Die beiden fahren einen Volkswagen Rallye-Käfer aus dem Jahr 1971. Für Martin ist es der zehnte Start bei dieser Veranstaltung.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">NL</country>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S6 E272</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230122500 +0000" stop="20261230125000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Performance-Showdown</sub-title>
+    <desc lang="de">Luxus, Speed, Hightech, Power: diese Sendung präsentiert die schnellsten und edelsten Autos der Welt. Wer macht das Rennen um den Titel Supercar? Edelste Verarbeitung, höchste Ingenieurskunst und der teuerste Preis entscheiden darüber.</desc>
+    <date>2023</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Abenteuer</category>
+    <category lang="de">Action</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230125000 +0000" stop="20261230132000 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <desc lang="de">Gezeigt werden die Neuheiten in der Welt der Mobilität, inklusive Autos und berühmte Fahrer.</desc>
+    <date>2012</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230132000 +0000" stop="20261230135000 +0000" channel="Motorvision+.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Deutsche SUV</sub-title>
+    <desc lang="de">BMW X5M, Audi Q7, Mercedes GLS und Porsche Cayenne turbo - es sind die stärksten und schnellsten SUVs der Welt. SportsUtilityVehicles Made in Germany gelten als Inbegriff für technische Perfektion, überlegene Fahrleistungen und einzigartigen Komfort.</desc>
+    <date>2018</date>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230135000 +0000" stop="20261230141500 +0000" channel="Motorvision+.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Volvo</sub-title>
+    <desc lang="de">Der Volvo aus Schweden ist in der Regel kantig, solide, sehr sicher und bequem. Jedes Modell ein Klassiker und zum Träumen schön.</desc>
+    <date>2018</date>
+    <category lang="de">Geschichte</category>
+    <category lang="de">Auto</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S1 E19</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230141500 +0000" stop="20261230153500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026 Qualifying</title>
+    <sub-title lang="de">Acura Grand Prix of Long Beach: Qualifying</sub-title>
+    <desc lang="de">Vom Streets of Long Beach Circuit in Long Beach, Kalifornien, USA.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230153500 +0000" stop="20261230160500 +0000" channel="Motorvision+.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Ride Thailand 2025, Motorradabenteuer Nordthailand Teil 5</sub-title>
+    <desc lang="de">Der Norden Thailands ist ein beliebtes Reiseziel, nicht nur für abenteuerlustige individuelle Touristen. Bekannt ist der Norden für seine bergigen, dicht bewaldeten Gebiete und somit ist diese Region auch ein Paradies für Motorradfahrer. Tausende von Kurven auf gut ausgebauten Straßen mit wenig Verkehr und einer Vielfalt an Kultur und Landschaft machen diese Region für uns nun schon zum 4. Mal zu einem perfekten Urlaubsziel, um den Winter in Deutschland zu entfliehen.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230160500 +0000" stop="20261230163500 +0000" channel="Motorvision+.de">
+    <title lang="de">Biker Lifestyle</title>
+    <sub-title lang="de">Alicante 2025 Kurvenrausch in den Bergen der Costa Blanca, Teil 1</sub-title>
+    <desc lang="de">Alicante - eine Region an der Costa Blanca in Spanien, die jedes Motorradfahrerherz höherschlagen lässt.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S14</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230163500 +0000" stop="20261230170500 +0000" channel="Motorvision+.de">
+    <title lang="de">Fastzone 2026</title>
+    <desc lang="de">Die Sendung zeigt einige der besten Motorsport-Momente, von Karts bis zur Formel Eins.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">DE</country>
+    <country lang="de">GB</country>
+    <episode-num system="onscreen">E26</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230170500 +0000" stop="20261230173500 +0000" channel="Motorvision+.de">
+    <title lang="de">Gearing Up 2026</title>
+    <sub-title lang="de">Folge 11</sub-title>
+    <desc lang="de">Die Sendung gibt Einblicke in das Geschehen der weltweit einzigartigsten Motorsport-Events.</desc>
+    <date>2022</date>
+    <category lang="de">Auto</category>
+    <country lang="de">GR</country>
+    <country lang="de">US</country>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230173500 +0000" stop="20261230180000 +0000" channel="Motorvision+.de">
+    <title lang="de">Perfect Ride</title>
+    <desc lang="de">Gezeigt werden die Neuheiten in der Welt der Mobilität, inklusive Autos und berühmte Fahrer.</desc>
+    <date>2012</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Wissen</category>
+    <country lang="de">DE</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="Motorvision+.de">
+    <title lang="de">Super Cars</title>
+    <sub-title lang="de">Porsche Motorlegenden</sub-title>
+    <desc lang="de">Der Porsche 911 ist eine deutsche Sportwagen-Ikone: kompakt, wertstabil und begehrt. Trotz hoher Produktionszahlen bleibt er ein Traum. Der Oldtimer-Händler Michael Schnabl hat sich auf seltene, exklusive Porsche-Modelle spezialisiert.</desc>
+    <date>2026</date>
+    <category lang="de">Auto</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S16 E234</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="Motorvision+.de">
+    <title lang="de">4x4 - Das Allrad Magazin</title>
+    <sub-title lang="de">VW-Allradler auf Schnee und Eis</sub-title>
+    <desc lang="de">Wir machen den ultimativen Wintertest am Polarkreis. Die drei neuesten Volkswagen-Allradler "Golf R", "Tiguan" und "ID.4 GTX" treten in Schweden auf Schnee und Eis gegeneinander an. Welcher VW liefert den größten Fahrspaß und die wildesten Drifts?</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <category lang="de">Magazin</category>
+    <category lang="de">Auto</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
+    <episode-num system="onscreen">S3 E88</episode-num>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230195500 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Sonsio GP</sub-title>
+    <desc lang="de">From Indianapolis Motor Speedway in Indianapolis.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230195500 +0000" stop="20261230202000 +0000" channel="Motorvision+.de">
+    <title lang="de">NZ Jetsprint Championship 2026</title>
+    <desc lang="de">Extreme Jetsprint-Action in Neuseeland. Enge Kurse, volle Power und spektakuläre Fahrten ¿ die NZ Jetsprint Championship mit maximalem Adrenalin.</desc>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230202000 +0000" stop="20261230205000 +0000" channel="Motorvision+.de">
+    <title lang="de">UIM F1H2O World Powerboat Championship 2026</title>
+    <desc lang="de">Für diesen Beitrag liegen keine weiteren Informationen vor.</desc>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230205000 +0000" stop="20261230212000 +0000" channel="Motorvision+.de">
+    <title lang="de">UIM Aquabike World Championship 2026</title>
+    <sub-title lang="de">2026 GP of Italy, Runabout &amp; Freestyle, Sardegna</sub-title>
+    <desc lang="de">Gezeigt werden spektakuläre und unterhaltsame Events, die auf dem Wasser stattfinden.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">FR</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230212000 +0000" stop="20261230222000 +0000" channel="Motorvision+.de">
+    <title lang="de">Australian Boat Racing 2026</title>
+    <desc lang="de">Griffith Cup, Part 2.</desc>
+    <date>2026</date>
+    <category lang="de">Sport</category>
+    <country lang="de">NZ</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230222000 +0000" stop="20261230230500 +0000" channel="Motorvision+.de">
+    <title lang="de">UIM E1 World Championship 2025</title>
+    <desc lang="de">Elektrische Powerboote im direkten Duell. Nachhaltig, spektakulär und zukunftsweisend ¿ die E1 Series bringt Hochgeschwindigkeitsrennen aufs Wasser.</desc>
+    <country lang="de">GB</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230230500 +0000" stop="20261230233500 +0000" channel="Motorvision+.de">
+    <title lang="de">P1 Class 1 Offshore Championship 2024</title>
+    <sub-title lang="de">P1 Class 1 Offshore Championship 2024 - Saratosa Offshore Grand Prix, Florida</sub-title>
+    <desc lang="de">Die Königsklasse unter den Rennsport-Booten, die Class-1-Meisterschaft, startet südlich von Tampa in Sarasota. An der Westküste von Florida steht ein spannendes Rennen mit Katamaranen mit über 1.000 PS Leistung auf dem Programm.</desc>
+    <date>2024</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
+  </programme>
+  <programme start="20261230233500 +0000" stop="20261231003000 +0000" channel="Motorvision+.de">
+    <title lang="de">NTT Indycar Series 2026</title>
+    <sub-title lang="de">Sonsio GP</sub-title>
+    <desc lang="de">From Indianapolis Motor Speedway in Indianapolis.</desc>
+    <date>2025</date>
+    <category lang="de">Sport</category>
+    <country lang="de">US</country>
+    <rating system="FSK">
+      <value>Keine Altersangabe</value>
+    </rating>
   </programme>
   <channel id="Rally.TV.de">
     <display-name lang="en">Rally TV</display-name>
