@@ -9,22 +9,6 @@
     <icon src="http://ngiss.t-online.de/cm1s/media/c106fe8ef548c796be95ef4d6e17d7718e8f765e.png" />
     <url>http://www.magentatv.de</url>
   </channel>
-  <programme start="20261228015500 +0000" stop="20261228025500 +0000" channel="Motorvision.TV.de">
-    <title lang="de">NZ Speedway Championship</title>
-    <sub-title lang="de">World 240s</sub-title>
-    <date>2026</date>
-    <category lang="de">Motorsport</category>
-    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
-    <country lang="de">NZ</country>
-  </programme>
-  <programme start="20261228025500 +0000" stop="20261228035000 +0000" channel="Motorvision.TV.de">
-    <title lang="de">NZ Speedway Championship</title>
-    <sub-title lang="de">NZ Stockcars</sub-title>
-    <date>2026</date>
-    <category lang="de">Motorsport</category>
-    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
-    <country lang="de">NZ</country>
-  </programme>
   <programme start="20261228035000 +0000" stop="20261228050000 +0000" channel="Motorvision.TV.de">
     <title lang="de">Motorsport: IndyCar Series</title>
     <sub-title lang="de">XPEL GP at Road America, Road America, Wisconsin</sub-title>
@@ -1168,6 +1152,325 @@
     <category lang="de">Motorsport</category>
     <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
     <country lang="de">NL</country>
+  </programme>
+  <programme start="20261231043500 +0000" stop="20261231050000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Super Cars</title>
+    <desc lang="de">Alltagsauto extrem! Wenn sich die Mittelklasse in Sportwagen verwandelt und bereit für die Rennstrecke ist. Der Mercedes-AMG C 63 S E Performance hat genau so viel Power wie sein Name lang ist: Unglaubliche 680 PS und das mit einem Vierzylinder. Wie geht das? Aber auch Audi schärft seinen besten Sport-ler nochmal nach. Der Audi RS4 bekommt eine extra Powerspritze. Was kann das Competition-Paket? (Senderinfo).</desc>
+    <date>2023</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231055000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Spotted</title>
+    <sub-title lang="de">SEMA Las Vegas</sub-title>
+    <desc lang="de">Im Mutterland des V8 wird jedes Jahr in Las Vegas die krasseste Automesse der Welt gefeiert. Auf der Sema präsentieren Hersteller, Tuner und Customer ihre Concept Cars, Visionen und handveredelten automobilen Schätze. Alles was in der Tuning-Szene Rang und namen hat gibt sich hier ein Stelldichein. Ob Hoonigan und Berufs-Raser Ken Block, die deutsche Tuning-Legende JP alias Jean-Pierre Krämer und Porsche Punk Magnus Walker. Alle lassen sich auf der SEMA inspirieren. (Senderinfo).</desc>
+    <date>2017</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231055000 +0000" stop="20261231062000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">4x4 – Das Allrad Magazin</title>
+    <sub-title lang="de">Allrad-Alleskönner</sub-title>
+    <desc lang="de">Diese Allradler meistern alles vom Sand, über Wasser bis hin zu schwerem Gelände. Selbst bei einer wochenlangen Expeditionsreise durch entlegenste Orte geben sie nicht auf. Wir checken, was hinter der neuen Land Rover Defender Trophy steckt, und testen das Sondermodell. Außerdem verraten wir 5 spannende Facts zum Ineos Grenadier. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231062000 +0000" stop="20261231064500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Abenteuer Allrad</title>
+    <desc lang="de">Ein Special Interest-Magazin rund um offroad-taugliche und allradgetriebene Fahrzeuge. Im Mittelpunkt stehen Gelände-Urgesteine und PKW mit Allradantrieb. (Senderinfo).</desc>
+    <date>2010</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231064500 +0000" stop="20261231074000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorsport: IndyCar Series</title>
+    <sub-title lang="de">Sonsio GP, Indianapolis Motor Speedway Road Course, Indiana</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Indycar</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261231074000 +0000" stop="20261231081000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Cars + Life</title>
+    <desc lang="de">Das neue Mobilmagazin präsentiert wöchentlich die aktuellsten Trends und Neuheiten der Autobranche. Egal ob kompakte Alltagshelden, windige City-Flitzer für den Großstadtdschungel, bullige SUVs für Familienausflüge oder moderne Elektro- und Wasserstofffahrzeuge: Unsere Experten nehmen Sie mit auf Probefahrt durch die Welt der Automobilität von heute und morgen. (Senderinfo).</desc>
+    <date>2021</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231081000 +0000" stop="20261231084000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Classic Ride</title>
+    <desc lang="de">Er trägt einen berühmten Namen und sollte auf der Rennstrecke den Ferraris einheizen. Der Bizzarrini GT 5300 von 1965. Giotto Bizzarrini, der Schöpfer des berühmten Ferrari GTO, wollte sich mit diesem Wagen bei seinem früheren Arbeitgeber Enzo Ferrari revanchieren, denn das Arbeitsverhältnis endete im Streit. Doch der italienische Supersportwagen mit dem amerikanischen V8-Herzen scheiterte grandios. Heute allerdings ist der Bizzarrini 5300 GT ein gesuchtes Sammlerstück und oft kostspieliger als ein Ferrari. (Senderinfo).</desc>
+    <date>2013</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231084000 +0000" stop="20261231090500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Dumbest Stuff on Wheels</title>
+    <sub-title lang="de">; Staffel 2</sub-title>
+    <desc lang="de">Skurrile Pannen, schräge Crashes und unglaublicher Nonsense auf vier Rädern, fabriziert im täglichen Leben und mit der Kamera verewigt. Super Training für die Lachmuskeln! (Senderinfo).</desc>
+    <credits>
+      <actor role="Narrator">Matt Iseman</actor>
+      <producer>Burt Kearns</producer>
+      <producer>Frank Sinton</producer>
+      <producer>Arthur Smith</producer>
+      <producer>Kent Weed</producer>
+    </credits>
+    <date>2011</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">USA</country>
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261231090500 +0000" stop="20261231093000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Tuning – Tiefer geht's nicht!</title>
+    <sub-title lang="de">Kadett C Coupe</sub-title>
+    <desc lang="de">Die Crew von BSG Racing kennt sich mit spektakulären Umbauten bestens aus. Dirk Hattenhauer und seine Jungs haben schon so einige Boliden veredelt. Jetzt haben sie sich ein ganz besonderes Projekt vorgenommen. Sie wollen einen alten Opel Kadett C Coupé so richtig aufmöbeln. (Senderinfo).</desc>
+    <date>2012</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E109</episode-num>
+  </programme>
+  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Mission Mobility</title>
+    <desc lang="de">GeigerCars aus München ist der größte deutsche US Autohändler. Seit 1979 verkauft Karl Geiger amerikanische Männerträume aus Stahl und Chrom. Nach über 33 Jahren in München Trudering platzt der Standort aus allen Nähten. Am neuen Standort in München gibt es einen riesigen Showroom für die Amiboliden. Wir begleiten Karl Geiger von GeigerCars zwei Tage bei der Arbeit am neuen Standort. Neben den letzten Arbeiten im neuen Heim geht auch das Tagesgeschäft weiter. (Senderinfo).</desc>
+    <date>2012</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231102500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Made in....</title>
+    <sub-title lang="de">Volkner Mobile</sub-title>
+    <desc lang="de">Es ist das außergewöhnlichste Luxuswohnmobil aus Deutschland. Der Performance von Volkner gehört zu den exklusivsten Reisemobilen der Welt. Dieses Luxusgefährt kostet weit über eine Million Euro. Das besondere an diesem Wohnmobil ist die eigene Garage zwischen den Achsen. Dieses System ist patentiert und einmalig im Reisemobilsektor. Hinter diesem aufsehenerregenden Reisemobil, stecken Gerhard Volkner und seine Frau Stephanie. (Senderinfo).</desc>
+    <date>2011</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261231102500 +0000" stop="20261231105500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorcycles</title>
+    <desc lang="de">Sie sind extrem leicht, stabil und sehen gut aus: Zubehörteile für Motorräder aus Carbon, dem Zauberstoff aus der Formel 1 und MotoGP. Was müssen Motorradfahrer beachten, die ihr Bike mit Carbonteilen aufwerten wollen? Worauf kommt's an, wenn man schnell mal einige Kilogramm Ballast sparen und die Optik des Motorrads deutlich aufwerten will? Wir vergleichen eine serienmäßige BMW F 800 R und ein Gegenstück mit Carbonteilen. Motorcycles beantwortet alle Fragen rund ums Schwarze Gold Carbon. (Senderinfo).</desc>
+    <date>2016</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231105500 +0000" stop="20261231112000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">MotorStories</title>
+    <sub-title lang="de">Mustang – 50 Years in Las Vegas</sub-title>
+    <desc lang="de">Im Spielerparadies Las Vegas treffen die unterschiedlichsten Sehnsüchte aufeinander. Hier erlebt Marco einen unvergesslichen Tag. In der Shelby Manufaktur am Las Vegas Raceway, werden vor seinen Augen exklusive Shelby Cobras für Kunden aus der ganzen Welt zusammengebaut. Atemberaubende, maßgeschneiderte Traumwagen, die der Schwerkraft trotzen und einen passenden Rahmen für Marcos Besuch auf der Jubiläumsveranstaltung Mustang 50 Years im Autodrom des Las Vegas Raceways liefern. Ein Streifzug zu den weltweiten Mustang Geburtstagsfeiern im Mustang Special zeigt, wie die Herzen der Pony Car Freunde schlagen ehe Marco seinen Road Trip, beseelt vo (Senderinfo).</desc>
+    <date>2014</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231112000 +0000" stop="20261231115000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">75 Jahre Porsche Motorsport</sub-title>
+    <desc lang="de">Auf Einladung des Hans-Peter Porsche Traumwerks feiert Moderator Martin Utberg auf der Oldtimermesse Classic Expo 75 Jahre Porsche Motorsport. In dieser Folge blickt er mit Geschäftsführer Sven Bössow auch auf ihre Erlebnisse und Abenteuer des vergangenen Jahres zurück. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261231115000 +0000" stop="20261231122000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Super Cars</title>
+    <desc lang="de">Heute stellen wir ein Adrenalin-Ensemble vor, das abseits der geläufigen Marken für überraschende Power und Fahrspaß sorgt. Benzin gegen Elektro! Zwei GTs, zwei Charaktere, ein Duell. Welcher Kia überzeugt mehr in drei spannenden Kategorien? Und noch einer, den man auf dem Schirm haben muss: Der Hyundai Kona N. Ein kompakter Kraftprotz, der den Puls in die Höhe treibt! (Senderinfo).</desc>
+    <date>2023</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231122000 +0000" stop="20261231124500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Perfect Ride</title>
+    <desc lang="de">Quadratisch, praktisch, gut! Wenn Design und Image zweitrangig sind und der reine Zweck im Vordergrund bietet VW jetzt 3 Antworten auf eine Frage: Multivan, ID.Buzz und Transporter sind die drei Alltagshelden für alle Fälle. Welcher kann was am besten? Und auch Geely setzt nicht auf einen pompösen Auftritt sondern auf Praktikablität zu guten Prisen. Das Hybrid-SUV Starray EM-i im Schnelltest. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231124500 +0000" stop="20261231131500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Dream Cars</title>
+    <sub-title lang="de">Internationale SUV</sub-title>
+    <desc lang="de">Luxus, Lifestyle und Exklusivität, keine anderen Autos transportieren diese Attribute besser als die SUVs von Range Rover, Bentley, Volvo und Infinity. Ob coole britische Eleganz, modernes reduziertes schwedisches Design oder ein sportliches japanisches Design – stilsicher und mit exzellenter Ausstattung verkörpern SUVs Exotik, Abenteuerlust und Lebensfreude. Ob Range Rover, Bentley Bentayga, Volvo XC90 oder Infinity QX70, DreamCars präsentiert die teuersten und exklusivsten SUVs der Welt. (Senderinfo).</desc>
+    <date>2015</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261231131500 +0000" stop="20261231134000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Land Rover</sub-title>
+    <desc lang="de">Robust, ehrlich, einfach, der Land Rover ist das Urgestein aller Geländewagen. 1948 gebaut als einfaches Auto für die britischen Farmer, wird der Land Rover schnell zum Exportschlager. Bereits zwei Jahre später wird er in über 70 Länder verkauft. Heute ist der Landy auf der ganzen Welt zu hause, ein Auto, mit dem man überall hin kommt, ein Alleskönner On- und Off-Road. Mit dem ersten Range Rover steigt die Marke Land Rover zum Nobelhersteller auf, ob Evoque, Discovery oder Freelander, alle fünf Modelle sind 'in'. Aber keiner ist so trendy wie der Landy. (Senderinfo).</desc>
+    <credits>
+      <director>Peter Schöllhorn</director>
+    </credits>
+    <date>2013</date>
+    <category lang="de">Dokuserie</category>
+    <icon src="http://img.tvspielfilm.de/84/16/9c/6b1aa6ae328b063a1f9c1684.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E20</episode-num>
+  </programme>
+  <programme start="20261231134000 +0000" stop="20261231151500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorsport: IndyCar Series</title>
+    <sub-title lang="de">Qualifying, Sonsio GP, Indianapolis Motor Speedway Road Course, Indiana</sub-title>
+    <date>2026</date>
+    <category lang="de">Indycar</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261231151500 +0000" stop="20261231154500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">New Zealand Jetsprint Championship</title>
+    <sub-title lang="de">Wanaka, Superboats</sub-title>
+    <desc lang="de">Extreme Jetsprint-Action in Neuseeland. Enge Kurse, volle Power und spektakuläre Fahrten die NZ Jetsprint Championship mit maximalem Adrenalin. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Wassersport</category>
+    <icon src="http://img.tvspielfilm.de/9b/71/4a/6177e3808189652ccb4a719b.jpeg" />
+    <country lang="de">NZ</country>
+  </programme>
+  <programme start="20261231154500 +0000" stop="20261231161000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorbootsport: F1H2O-Weltmeisterschaft</title>
+    <sub-title lang="de">GP of Shanghai, China</sub-title>
+    <desc lang="de">Laut Weltdachverband UIM ist die H20 die schnellste Außenbord-Rennbootserie bei Rundstreckenrennen. Über 150 mph sind die Boote schnell, wobei die Fahrer eine gute Kondition beweisen müssen, da sie ordentlich durchgeschüttelt werden. Die Rennklasse wird momentan von Philippe Chiappe dominiert, der es als einer von nur drei Fahrern schaffte, dreimal hintereinander den Titel zu gewinnen. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Wassersport</category>
+    <icon src="http://img.tvspielfilm.de/9b/71/4a/6177e3808189652ccb4a719b.jpeg" />
+    <country lang="de">F</country>
+  </programme>
+  <programme start="20261231161000 +0000" stop="20261231164000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">UIM-ABP Aquabike World Championship</title>
+    <sub-title lang="de">GP of Italy, Runabout &amp; Freestyle, Sardegna</sub-title>
+    <desc lang="de">Die UIM-ABP Aquabike Class Pro World Championship startet in eine neue actiongeladene Saison. Die gemeldeten Piloten versprechen auch in diesem Jahr wieder spannende Rennen auf dem Wasser. MOTORVISION TV zeigt die Highlights der ersten Runde. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Wassersport</category>
+    <icon src="http://img.tvspielfilm.de/9b/71/4a/6177e3808189652ccb4a719b.jpeg" />
+    <country lang="de">F</country>
+  </programme>
+  <programme start="20261231164000 +0000" stop="20261231174000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Australian Boat Racing</title>
+    <sub-title lang="de">Griffith Cup,</sub-title>
+    <desc lang="de">Extreme Powerboote auf offenem Wasser. Hohe Geschwindigkeiten, Wellen und Nervenkitzel die Offshore Superboat Championship ist Australiens wichtigste Boot-Serie. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">NZ</country>
+  </programme>
+  <programme start="20261231174000 +0000" stop="20261231183000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">UIM E1 World Championship 2025</title>
+    <sub-title lang="de">E1 Dubrovnik GP, Dubrovnik, Croatia</sub-title>
+    <desc lang="de">Elektrische Powerboote im direkten Duell. Nachhaltig, spektakulär und zukunftsweisend die E1 Series bringt Hochgeschwindigkeitsrennen aufs Wasser. (Senderinfo).</desc>
+    <date>2025</date>
+    <category lang="de">Programm nach Ansage</category>
+    <icon src="http://img.tvspielfilm.de/10/41/4a/6177d8f58189652ccb4a4110.jpeg" />
+    <country lang="de">GB</country>
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">P1 Offshore Championship</title>
+    <sub-title lang="de">Sarasota Offshore Grand Prix, Florida</sub-title>
+    <desc lang="de">Die Königsklasse unter den Rennsport-Booten, die Class-1-Meisterschaft, startet südlich von Tampa in Sarasota. An der Westküste von Florida steht ein spannendes Rennen mit Katamarane mit über 1.000 PS Leistung auf dem Programm. Wer holt sich den Sieg? (Senderinfo).</desc>
+    <date>2024</date>
+    <category lang="de">Wassersport</category>
+    <icon src="http://img.tvspielfilm.de/9b/71/4a/6177e3808189652ccb4a719b.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231195500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorsport: IndyCar Series</title>
+    <sub-title lang="de">Indianapolis 500, Indianapolis Motor Speedway, Indiana</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Indycar</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">USA</country>
+  </programme>
+  <programme start="20261231195500 +0000" stop="20261231202000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Top Speed Classic</title>
+    <desc lang="de">In Top Speed dreht sich alles um klassische Automobile. Moderator Martin Utberg nimmt aktiv an den schönsten Oldtimerveranstaltungen der Welt teil. Hier sehen Sie nicht nur alte Autos, sondern erleben auch die ganze Geschichte der klassischen Juwelen und ihrer Besitzer. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261231202000 +0000" stop="20261231205000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Belcar Endurance Championship 2026</title>
+    <sub-title lang="de">American Festival Nascar, Zolder</sub-title>
+    <date>2026</date>
+    <category lang="de">Programm nach Ansage</category>
+    <icon src="http://img.tvspielfilm.de/10/41/4a/6177d8f58189652ccb4a4110.jpeg" />
+    <country lang="de">B</country>
+  </programme>
+  <programme start="20261231205000 +0000" stop="20261231211500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Top Speed Classic</title>
+    <sub-title lang="de">Nikolaus im Hans-Peter Porsche Traumwerk</sub-title>
+    <desc lang="de">In der letzten Top-Speed-Folge des Jahres kommt Nikolaus auf besondere Weise ins Hans-Peter Porsche Traumwerk. Dort empfängt Moderator Martin Utberg Fritz Lehensteiner, den Präsidenten der IGM Salzburgring, und spricht mit ihm über seine Arbeit an der Rennstrecke. Und Martin blickt auf die Abenteuer zurück, die er 2026 mit Traumwerk-Geschäftsführer Sven Bössow erlebt hat, von der Ennstal-Classic bis zur Ausfahrt mit Porsche-Diesel-Traktoren. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">NL</country>
+  </programme>
+  <programme start="20261231211500 +0000" stop="20261231214500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Car History</title>
+    <sub-title lang="de">Opel Klassiker</sub-title>
+    <desc lang="de">Die 60er und 70er – die goldenen Jahre für Opel. Die Traditionsmarke läuft zur Höchstform auf. Ascona, Manta, Rekord und GT: Opel ist mehr als nur ein Auto, Opel ist ein Lebensgefühl. Opel ist bunt, modisch, aufregend – und baut einen Klassiker nach dem anderen. Heute sind sie alle Kult. Car History zeigt die Blütezeit von Opel. (Senderinfo).</desc>
+    <date>2013</date>
+    <category lang="de">Dokuserie</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E11</episode-num>
+  </programme>
+  <programme start="20261231214500 +0000" stop="20261231221500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Classic Ride</title>
+    <desc lang="de">Opel-Rekord-Rennwagen, genannt die 'Schwarze Witwe'. Gebaut als inoffizielles Geheimprojekt sorgte die vom Biedermann zum Brandstifter umgebaute Limousine Ende der Sechziger Jahre für Furore auf der Rennstrecke. Bekannte Fahrer wie Erich Bitter und Niki Lauda fuhren mit dem 180 PS starken Rüsselsheimer zahlreiche Erfolge ein. Dann verschwand der Rennwagen auf mysteriöse Weise. Jetzt gibt es die Schwarze Witwe wieder und Motorvision war beim ersten Rollout auf der Rennstrecke dabei. (Senderinfo).</desc>
+    <date>2013</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231221500 +0000" stop="20261231224500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorheads</title>
+    <sub-title lang="de">Alois Ruf</sub-title>
+    <desc lang="de">Pfaffenhausen im Unterallgäu. In dieser idyllischen Marktgemeinde werden seit annähernd fünf Jahrzehnten exklusive Sportwagen auf Porsche-Basis entworfen und gebaut. Von der Firma Ruf Automobile. Inhaber, Ideengeber und Mittelpunkt dieser innovativen Firma ist Alois Ruf, ein Unternehmer aus Leidenschaft. (Senderinfo).</desc>
+    <date>2011</date>
+    <category lang="de">Dokumentationsreihe</category>
+    <icon src="http://img.tvspielfilm.de/0a/0c/4a/6177c5e58189652ccb4a0c0a.jpeg" />
+    <country lang="de">D</country>
+    <episode-num system="onscreen">E9</episode-num>
+  </programme>
+  <programme start="20261231224500 +0000" stop="20261231231000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Classic Races</title>
+    <sub-title lang="de">Rallye Portugal</sub-title>
+    <desc lang="de">Die packendsten Motorsportereignisse der letzten Jahrzehnte! Autorennen aus der Vorkriegs- und aus der Nachkriegszeit mit Original-Kommentaren. Eine Zeitreise an die Rennstrecken von einst. (Senderinfo).</desc>
+    <date>2013</date>
+    <category lang="de">Motorsport</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231231000 +0000" stop="20261231234000 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Classic</title>
+    <desc lang="de">Oldtimer und alles, was dazu gehört: Events, Rennsport, Portraits, Schraubertipps und die schönsten Bilder der Automobil-Archive aus aller Welt. Die schönsten Oldies, die schärfsten Rennwagen aus vergangenen Epochen. (Senderinfo).</desc>
+    <date>2010</date>
+    <category lang="de">Magazin</category>
+    <icon src="http://img.tvspielfilm.de/a1/29/4a/6177d1a08189652ccb4a29a1.jpeg" />
+    <country lang="de">D</country>
+  </programme>
+  <programme start="20261231234000 +0000" stop="20270101003500 +0000" channel="Motorvision.TV.de">
+    <title lang="de">Motorsport: IndyCar Series</title>
+    <sub-title lang="de">Indianapolis 500, Indianapolis Motor Speedway, Indiana</sub-title>
+    <desc lang="de">Amerikas führende Open-Wheel-Serie. Ovale, Straßenkurse, Rundkurse und das legendäre Indianapolis 500 pure Rennsport-Leidenschaft in der NTT IndyCar Series. (Senderinfo).</desc>
+    <date>2026</date>
+    <category lang="de">Indycar</category>
+    <icon src="http://img.tvspielfilm.de/e9/40/4a/6177d8d78189652ccb4a40e9.jpeg" />
+    <country lang="de">USA</country>
   </programme>
   <programme start="20261228015500 +0000" stop="20261228025500 +0000" channel="Motorvision+.de">
     <title lang="de">NZ Speedway Championship 2026</title>
